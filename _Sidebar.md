@@ -97,10 +97,14 @@
 #####Debugging
 * [[return]]
 
-###Query filters
-* [[in]]
-* [[notin]]
-* [[onlyin]]
-* [[for]]
-* [[with]]
-* [[without]]
+###Queries
+#####Filters
+* [[in (query filter)]]
+* [[notin (query filter)]]
+* [[onlyin (query filter)]]
+* [[for (query filter)]]
+* [[with (query filter)]]
+* [[without (query filter)]]
+
+#####Modifiers
+* [[-pat (query modifier)]]
