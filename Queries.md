@@ -130,11 +130,11 @@ This example finds two words that start with the same letter:
 
 **Code**
 ```
-[def letter/
+[sub letter/
     [sync start-letter/uniform]
     {a|b|c|d|e|f|g|h|i|j|k|l|m|n|o|p|q|r|s|t|u|v|w|x|y|z}
 ]
-<adj with-pat ^[sub letter]> <noun with-pat ^[sub letter]>
+<adj with-pat ^[$letter]> <noun with-pat ^[$letter]>
 ```
 
 **Possible Outputs**
@@ -164,9 +164,9 @@ Dick, Brock, Collin, Doug, Kondo
 This example generates random character blacklists and uses them to query lists of matching words:
 **Code**
 ```
-[def letter/{a|b|c|d|e|f|g|h|i|j|k|l|m|n|o|p|q|r|s|t|u|v|w|x|y|z}]
+[sub letter/{a|b|c|d|e|f|g|h|i|j|k|l|m|n|o|p|q|r|s|t|u|v|w|x|y|z}]
 
-[idef blacklist/
+[isub blacklist/
 \\\[
 	[rep 3]
 	{
@@ -176,8 +176,8 @@ This example generates random character blacklists and uses them to query lists 
 	}
 \\\]]
 
-Five nouns not containing [sub blacklist]:\n\n
-[rep 5][sep ,\s]{<noun without-pat [sub blacklist]>}
+Five nouns not containing [$blacklist]:\n\n
+[rep 5][sep ,\s]{<noun without-pat [$blacklist]>}
 ```
 
 **Possible Outputs**
