@@ -102,3 +102,11 @@
 ####Debugging
 
 * **[return](return)**
+
+###Query filters
+* **[in](in)**
+* **[notin](notin)**
+* **[onlyin](onlyin)**
+* **[for](for)**
+* **[with](with)**
+* **[without](without)**
