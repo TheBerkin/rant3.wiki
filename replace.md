@@ -30,5 +30,5 @@ The following demonstrates an example of how `replace` can be used to introduce 
 ```
 
 ##See also
-* **[match](match)**
-* **[replacei](replacei)**
+* **[[match]]**
+* **[[replacei]]**
