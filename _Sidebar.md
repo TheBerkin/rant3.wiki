@@ -99,12 +99,12 @@
 
 ###Queries
 #####Filters
-* [[in (query filter)]]
-* [[notin (query filter)]]
-* [[onlyin (query filter)]]
-* [[for (query filter)]]
-* [[with (query filter)]]
-* [[without (query filter)]]
+* [[in]]
+* [[notin]]
+* [[onlyin]]
+* [[for]]
+* [[with]]
+* [[without]]
 
 #####Modifiers
-* [[-pat (query modifier)]]
+* [[-pat]]
