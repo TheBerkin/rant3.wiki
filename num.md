@@ -12,7 +12,6 @@ The following code uses the `num` tag to generate a series of numbers between 1 
 
 **Code**
 ```
-#!text
 [rep 36][sep \n]
 {
     [num 1/100]
