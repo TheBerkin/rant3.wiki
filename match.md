@@ -24,4 +24,4 @@ Thee quuiick broown foox juumps ooveer thee laazy doog.
 ```
 
 ##See also
-* **[replace](replace)**
+* **[[replace]]**
