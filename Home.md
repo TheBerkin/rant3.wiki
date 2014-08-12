@@ -1,0 +1,81 @@
+**Manhood** is a multi-paradigm templating language designed for introducing randomized variations into textual output.
+
+##Overview and terminology
+A program written in Manhood is henceforth known as a 'pattern'. Patterns are composed of four main components:
+
+###Text
+Any regular text inserted outside of reserved Manhood tokens are printed exactly as they are written. This is a valid Manhood pattern:
+```
+Hello, world!
+```
+This simply outputs "Hello, world!" when run.
+
+###[Tags](Tags)
+Tags are predefined functions that can be inlined and change how the pattern is interpreted. Tags are defined inside of brackets (`[ ]`). The first word that appears inside of a tag specifies what function the tag performs. For example, the `caps` tag will change how text is capitalized following the tag:
+```
+[caps lower]I Am Speaking Softly. [caps upper]I Am yelling Loudly!
+```
+This produces the following:
+```
+i am speaking softly. I AM YELLING LOUDLY!
+```
+###[Blocks](Blocks)
+
+Blocks are used to identify sections of a pattern and apply specialized behavior to them. They can also be used to introduce branching options. Blocks are defined by surrounding the desired code with braces (`{ }`) and sectioning off branching options with vertical bars (`|`). Here are a couple of examples:
+```
+{This is a single-option block.}
+```
+This will output the text: `This is a single-option block.`
+
+Now look at this example with three options:
+```
+{Option A|Option B|Option C}
+```
+If you run this several times, you'll see these outputs, randomly selected from the block:
+
+* `Option A`
+* `Option B`
+* `Option C`
+
+You can also place block options on different lines and indent them. Here's the same code above, indented and with the options separated by line:
+```
+{
+    Option A
+    |Option B
+    |Option C
+}
+```
+###[Queries](Queries)
+Queries are used to search dictionary files provided to the Manhood API for specific entries. A random entry from the results is chosen and inserted into the output. Queries are defined using triangular brackets (`< >`) with the search parameters inside.
+
+Here's a simple noun query used in a sentence:
+```
+I could really use a <noun> right now.
+```
+When run, the `<noun>` part is replaced with a random word from the dictionary named `noun`. One such output might look like this:
+```
+I could really use a nuclear missile right now.
+```
+
+Queries can include filtering parameters to make searching more specific. They can also pick a certain version of a word, like the past tense of a verb or the plural of a noun. Here are a few examples:
+```
+<verb.ing in violent>
+<noun.plural>
+<adj in appearance/without \->
+<noun.plural
+    in long/
+    in weapon/
+    with (gun|rifle|pistol)
+>
+```
+##Documentation
+* Manhood .NET API
+* [Text formatting](Text%20formatting)
+* [Comments](Comments)
+* [Tags](Tags)
+* [Blocks](Blocks)
+* [Queries](Queries)
+
+##Tutorials
+
+TODO
