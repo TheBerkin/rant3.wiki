@@ -1,5 +1,5 @@
 ###Tags
-* Formatting
+* **Formatting**
     * **[[caps]]**
     * **[[fuse]]**
     * **[[replace]]**
@@ -7,27 +7,27 @@
     * **[[match]]**
     * **[[cut]]**
 
-* Output Conditionals
+* **Output Conditionals**
     * **[[alt]]**
     * **[[any]]**
 
-* Flags
+* **Flags**
     * **[[define]]**
     * **[[undef]]**
     * **[[ifdef]]**
     * **[[ifndef]]**
     * **[[else]]**
 
-* Generators
+* **Generators**
     * **[[num]]**
     * **[[string]]**
 
-* Weighted selection
+* **Weighted selection**
     * **[[pick]]**
     * **[[to]]**
     * **[[past]]**
 
-* Block attributes
+* **Block attributes**
     * **[[sync]]**
     * **[[chance]]**
     * **[[rep]]**
@@ -36,10 +36,10 @@
     * **[[before]]**
     * **[[after]]**
 
-* Context level manipulation
+* **Context level manipulation**
     * **[[up]]**
 
-* Repeater conditionals
+* **Repeater conditionals**
     * **[[even]]**
     * **[[odd]]**
     * **[[first]]**
@@ -49,14 +49,14 @@
     * **[[middle]]**
     * **[[notmiddle]]**
 
-* Repeater stats
+* **Repeater stats**
     * **[[repnum]]**
     * **[[repindex]]**
     * **[[repcount]]**
     * **[[reprem]]**
     * **[[repdepth]]**
 
-* Lists
+* **Lists**
     * **[[lst]]**
     * **[[lstadd]]**
     * **[[lstaddi]]**
@@ -72,7 +72,7 @@
     * **[[lstcopy]]**
     * **[[lstcount]]**
 
-* Subroutines
+* **Subroutines**
     * **[[call]]**
     * **[[icall]]**
     * **[[sub]]**
@@ -80,7 +80,7 @@
     * **[[arg]]**
     * **[[evalarg]]**
 
-* Synchronization
+* **Synchronization**
     * **[[br]]**
     * **[[ub]]**
     * **[[reseed]]**
@@ -90,17 +90,17 @@
     * **[[step]]**
     * **[[desync]]**
 
-* Output control
+* **Output control**
     * **[[out]]**
     * **[[dump]]**
 
-* Debugging
+* **Debugging**
     * **[[return]]**
 
 ###Query filters
-    * **[[in]]**
-    * **[[notin]]**
-    * **[[onlyin]]**
-    * **[[for]]**
-    * **[[with]]**
-    * **[[without]]**
+* **[[in]]**
+* **[[notin]]**
+* **[[onlyin]]**
+* **[[for]]**
+* **[[with]]**
+* **[[without]]**
