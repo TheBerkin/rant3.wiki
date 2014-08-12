@@ -1,113 +1,113 @@
 ###Tags
 ####Formatting
 
-* **[caps](caps)**
-* **[fuse](fuse)**
-* **[replace](replace)**
-* **[replacei](replacei)**
-* **[match](match)**
-* **[cut](cut)**
+* **[[caps]]**
+* **[[fuse]]**
+* **[[replace]]**
+* **[[replacei]]**
+* **[[match]]**
+* **[[cut]]**
 
 ####Output Conditionals
-* **[alt](alt)**
-* **[any](any)**
+* **[[alt]]**
+* **[[any]]**
 
 ####Flags
-* **[define](define)**
-* **[undef](undef)**
-* **[ifdef](ifdef)**
-* **[ifndef](ifndef)**
-* **[else](else)**
+* **[[define]]**
+* **[[undef]]**
+* **[[ifdef]]**
+* **[[ifndef]]**
+* **[[else]]**
 
 ####Generators
 
-* **[num](num)**
-* **[string](string)**
+* **[[num]]**
+* **[[string]]**
 
 ####Weighted selection
-* **[pick](pick)**
-* **[to](to)**
-* **[past](past)**
+* **[[pick]]**
+* **[[to]]**
+* **[[past]]**
 
 ####Block attributes
 
-* **[sync](sync)**
-* **[chance](chance)**
-* **[rep](rep)**
-* **[sep](sep)**
-* **[rs](rs)**
-* **[before](before)**
-* **[after](after)**
+* **[[sync]]**
+* **[[chance]]**
+* **[[rep]]**
+* **[[sep]]**
+* **[[rs]]**
+* **[[before]]**
+* **[[after]]**
 
 ####Context level manipulation
-* **[up](up)**
+* **[[up]]**
 
 ####Repeater conditionals
-* **[even](even)**
-* **[odd](odd)**
-* **[first](first)**
-* **[last](last)**
-* **[notfirst](notfirst)**
-* **[notlast](notlast)**
-* **[middle](middle)**
-* **[notmiddle](notmiddle)**
+* **[[even]]**
+* **[[odd]]**
+* **[[first]]**
+* **[[last]]**
+* **[[notfirst]]**
+* **[[notlast]]**
+* **[[middle]]**
+* **[[notmiddle]]**
 
 ####Repeater stats
-* **[repnum](repnum)**
-* **[repindex](repindex)**
-* **[repcount](repcount)**
-* **[reprem](reprem)**
-* **[repdepth](repdepth)**
+* **[[repnum]]**
+* **[[repindex]]**
+* **[[repcount]]**
+* **[[reprem]]**
+* **[[repdepth]]**
 
 ####Lists
-* **[lst](lst)**
-* **[lstadd](lstadd)**
-* **[lstaddi](lstaddi)**
-* **[lstclear](lstclear)**
-* **[lstpop](lstpop)**
-* **[lstpopi](lstpopi)**
-* **[lstpeek](lstpeek)**
-* **[lstpeeki](lstpeeki)**
-* **[lstget](lstget)**
-* **[lstgeti](lstgeti)**
-* **[lstremove](lstremove)**
-* **[lstblock](lstblock)**
-* **[lstcopy](lstcopy)**
-* **[lstcount](lstcount)**
+* **[[lst]]**
+* **[[lstadd]]**
+* **[[lstaddi]]**
+* **[[lstclear]]**
+* **[[lstpop]]**
+* **[[lstpopi]]**
+* **[[lstpeek]]**
+* **[[lstpeeki]]**
+* **[[lstget]]**
+* **[[lstgeti]]**
+* **[[lstremove]]**
+* **[[lstblock]]**
+* **[[lstcopy]]**
+* **[[lstcount]]**
 
 ####Subroutines
 
-* **[call](call)**
-* **[icall](icall)**
-* **[sub](sub)**
-* **[isub](isub)**
-* **[arg](arg)**
-* **[evalarg](evalarg)**
+* **[[call]]**
+* **[[icall]]**
+* **[[sub]]**
+* **[[isub]]**
+* **[[arg]]**
+* **[[evalarg]]**
 
 ####Synchronization
 
-* **[br](br)**
-* **[ub](ub)**
-* **[reseed](reseed)**
-* **[reset](reset)**
-* **[pin](pin)**
-* **[unpin](unpin)**
-* **[step](step)**
-* **[desync](desync)**
+* **[[br]]**
+* **[[ub]]**
+* **[[reseed]]**
+* **[[reset]]**
+* **[[pin]]**
+* **[[unpin]]**
+* **[[step]]**
+* **[[desync]]**
 
 ####Output control
 
-* **[out](out)**
-* **[dump](dump)**
+* **[[out]]**
+* **[[dump]]**
 
 ####Debugging
 
-* **[return](return)**
+* **[[return]]**
 
 ###Query filters
-* **[in](in)**
-* **[notin](notin)**
-* **[onlyin](onlyin)**
-* **[for](for)**
-* **[with](with)**
-* **[without](without)**
+* **[[in]]**
+* **[[notin]]**
+* **[[onlyin]]**
+* **[[for]]**
+* **[[with]]**
+* **[[without]]**
