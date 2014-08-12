@@ -1,5 +1,5 @@
-#Tags
-##Formatting
+###Tags
+####Formatting
 
 * **[caps](caps)**
 * **[fuse](fuse)**
@@ -7,28 +7,28 @@
 * **[match](match)**
 * **[cut](cut)**
 
-##Output Conditionals
+####Output Conditionals
 * **[alt](alt)**
 * **[any](any)**
 
-##Flags
+####Flags
 * **[define](define)**
 * **[undef](undef)**
 * **[ifdef](ifdef)**
 * **[ifndef](ifndef)**
 * **[else](else)**
 
-##Generators
+####Generators
 
 * **[num](num)**
 * **[string](string)**
 
-##Weighted selection
+####Weighted selection
 * **[pick](pick)**
 * **[to](to)**
 * **[past](past)**
 
-##Block attributes
+####Block attributes
 
 * **[sync](sync)**
 * **[chance](chance)**
@@ -38,10 +38,10 @@
 * **[before](before)**
 * **[after](after)**
 
-##Context level manipulation
+####Context level manipulation
 * **[up](up)**
 
-##Repeater conditionals
+####Repeater conditionals
 * **[even](even)**
 * **[odd](odd)**
 * **[first](first)**
@@ -51,14 +51,14 @@
 * **[middle](middle)**
 * **[notmiddle](notmiddle)**
 
-##Repeater stats
+####Repeater stats
 * **[repnum](repnum)**
 * **[repindex](repindex)**
 * **[repcount](repcount)**
 * **[reprem](reprem)**
 * **[repdepth](repdepth)**
 
-##Lists
+####Lists
 * **[lst](lst)**
 * **[lstadd](lstadd)**
 * **[lstaddi](lstaddi)**
@@ -74,7 +74,7 @@
 * **[lstcopy](lstcopy)**
 * **[lstcount](lstcount)**
 
-##Subroutines
+####Subroutines
 
 * **[call](call)**
 * **[icall](icall)**
@@ -83,7 +83,7 @@
 * **[arg](arg)**
 * **[evalarg](evalarg)**
 
-##Synchronization
+####Synchronization
 
 * **[br](br)**
 * **[ub](ub)**
@@ -94,11 +94,11 @@
 * **[step](step)**
 * **[desync](desync)**
 
-##Output control
+####Output control
 
 * **[out](out)**
 * **[dump](dump)**
 
-##Debugging
+####Debugging
 
 * **[return](return)**
