@@ -4,6 +4,7 @@
 * **[caps](caps)**
 * **[fuse](fuse)**
 * **[replace](replace)**
+* **[replacei](replacei)**
 * **[match](match)**
 * **[cut](cut)**
 
