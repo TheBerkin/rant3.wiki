@@ -13,23 +13,13 @@ All tags use one of the following formats:
 ##Usage
 Tags may be inlined in the middle of text or placed on their own line. They can go anywhere you want, and will only activate once the interpreter reads up to the place the tag resides. Here are a couple of examples to illustrate this:
 
-**Code**
 ```
-[caps lower]I Am Speaking Quietly. [caps upper]I Am Yelling Loudly!
-
+[caps lower]This is in lowercase. [caps upper]This is in uppercase!
 ```
-
-**Output**
-```
-i am speaking quietly. I AM YELLING LOUDLY!
-```
-
-**Code**
 ```
 [rep 10]
 [sep ,\s]
 {<noun.plural>}!
-
 ```
 
 **Output**
