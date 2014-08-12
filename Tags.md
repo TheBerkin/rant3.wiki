@@ -3,7 +3,7 @@ Tags provide the majority of functionality in Manhood. They perform various task
 ##Format
 All tags use one of the following formats:
 ```
-#!text
+
 [tagname]
 
 [tagname arg]
@@ -16,20 +16,20 @@ Tags may be inlined in the middle of text or placed on their own line. They can 
 
 **Code**
 ```
-#!text
+
 [caps lower]I Am Speaking Quietly. [caps upper]I Am Yelling Loudly!
 
 ```
 
 **Output**
 ```
-#!text
+
 i am speaking quietly. I AM YELLING LOUDLY!
 ```
 
 **Code**
 ```
-#!text
+
 [rep 10]
 [sep ,\s]
 {<noun.plural>}!
@@ -38,7 +38,7 @@ i am speaking quietly. I AM YELLING LOUDLY!
 
 **Output**
 ```
-#!text
+
 
 toilets, robots, cocktails, men, motorcycles, velociraptors, cannons, bread, boots, enigmas!
 ```
