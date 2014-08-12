@@ -1,11 +1,11 @@
 ###Tags
-* **Formatting**
-    * **[[caps]]**
-    * **[[fuse]]**
-    * **[[replace]]**
-    * **[[replacei]]**
-    * **[[match]]**
-    * **[[cut]]**
+##### Formatting
+* **[[caps]]**
+* **[[fuse]]**
+* **[[replace]]**
+* **[[replacei]]**
+* **[[match]]**
+* **[[cut]]**
 
 * **Output Conditionals**
     * **[[alt]]**
