@@ -16,7 +16,6 @@ The following examples demonstrate usage of the `sep` tag with repeating blocks:
 {
     Example Text
 }
-
 ```
 
 **Output**
