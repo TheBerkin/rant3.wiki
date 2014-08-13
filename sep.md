@@ -1,4 +1,4 @@
-The `sep` tag is a block attribute tag that specifies a separator string to insert between block repetitions. It is intended to be used in conjunction with the `rep` tag.
+The `sep` tag is a block attribute tag that specifies a separator string to insert between block repetitions. It is intended to be used in conjunction with the [[`rep`]] tag.
 
 ##Syntax
 ```
