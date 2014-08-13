@@ -1,5 +1,5 @@
 ###Tags
-#### Formatting
+#####Formatting
 * [[caps]]
 * [[fuse]]
 * [[replace]]
