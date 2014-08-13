@@ -13,7 +13,6 @@ The following demonstrates the behavior of a few repeaters with different parame
 **Code**
 ```
 mua[rep 20]{ha}!
-
 ```
 
 **Output**
