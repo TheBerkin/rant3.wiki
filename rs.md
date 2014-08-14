@@ -10,9 +10,14 @@ The `rs` tag assigns a repeater and a separator to the next block. It is a combi
 ##Usage
 Here is a simple example of `rs` usage where a repeater prints the numbers 1 to 10, separated by commas:
 
-**Code**
+**Code (rs)**
 ```
 [rs 10/,\s]{[#]}
+```
+
+**Code (rep + sep)**
+```
+[rep 10][sep ,\s]{[#]}
 ```
 
 **Output**
