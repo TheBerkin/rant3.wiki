@@ -2,9 +2,9 @@ The `after` tag is a block attribute tag that specifies an pattern that will be 
 
 ##Syntax
 ```
-[after <expression>]
+[after <pattern>]
 ```
-* `expression` *(Constant)*: The pattern to evaluate after the content of the block element.
+* `pattern` *(Constant)*: The pattern to evaluate after the content of the block element.
 
 ##Usage
 This example demonstrates how to emulate the behavior of the [[sep]] tag using `after`.
