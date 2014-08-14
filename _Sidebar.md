@@ -11,7 +11,7 @@
 * [[alt]]
 * [[any]]
 
-#####Flags
+#####[[Flags]]
 * [[define]]
 * [[undef]]
 * [[ifdef]]
@@ -59,7 +59,7 @@
 * [[reprem]]
 * [[repdepth]]
 
-#####Lists
+#####[[Lists]]
 * [[lst]]
 * [[lstadd]]
 * [[lstaddi]]
@@ -75,7 +75,7 @@
 * [[lstcopy]]
 * [[lstcount]]
 
-#####Subroutines
+#####[[Subroutines]]
 * [[call]]
 * [[icall]]
 * [[sub]]
