@@ -1,4 +1,4 @@
-The `rs` tag assigns a repeater and a separator to the next block. It is a combined version of the `rep` and `sep` tags, particularly useful in situations where the two are often used in conjunction.
+The `rs` tag assigns a repeater and a separator to the next block. It is a combined version of the [[rep]] and [[sep]] tags, particularly useful in situations where the two are often used in conjunction.
 
 ##Syntax
 ```
@@ -19,3 +19,7 @@ Here is a simple example of `rs` usage where a repeater prints the numbers 1 to 
 ```
 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
 ```
+
+##See also
+* [[rep]]
+* [[sep]]
