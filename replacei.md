@@ -1,4 +1,4 @@
-The `replacei` tag is the case-invariant version of the [`replace`](replace) tag.
+The `replacei` tag is the case-invariant version of the [[replace]] tag.
 
 ##Syntax
 ```
