@@ -36,6 +36,9 @@
 * [[before]]
 * [[after]]
 
+#####Block factories
+* [[charblock]]
+
 #####Context level manipulation
 * [[up]]
 
