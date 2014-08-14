@@ -70,11 +70,11 @@ Queries can include filtering parameters to make searching more specific. They c
 ```
 ##Documentation
 * Manhood .NET API
-* [Text formatting](Text%20formatting)
-* [Comments](Comments)
-* [Tags](Tags)
-* [Blocks](Blocks)
-* [Queries](Queries)
+* [[Escape sequences]]
+* [[Comments]]
+* [[Tags]]
+* [[Blocks]]
+* [[Queries]]
 
 ##Tutorials
 
