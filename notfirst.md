@@ -1,4 +1,4 @@
-The `notfirst` tag is used within repeaters to evaluate an expression only if the current iteration is *not* the first one.
+The `notfirst` tag is used within repeaters to evaluate a pattern only if the current iteration is *not* the first one.
 
 ##Syntax
 ```
