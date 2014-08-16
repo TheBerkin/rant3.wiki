@@ -29,6 +29,6 @@ Iteration 10 of 10...
 ##See also
 * [[rep]]
 * [[repnum]]
-* [[repidex]]
+* [[repindex]]
 * [[reprem]]
 * [[repdepth]]
