@@ -1,4 +1,4 @@
-The `icall` tag executes a subroutine of the name provided by the passed expression. The subroutine must first be defined with `sub` or `isub`.
+The `icall` tag executes a subroutine of the name provided by the passed pattern. The subroutine must first be defined with `sub` or `isub`.
 
 ##Syntax
 ```
