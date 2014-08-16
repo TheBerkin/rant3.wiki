@@ -57,7 +57,7 @@ A more practical example of variable usage can be seen in the Fibonacci sequence
 
 [rep 24][sep ,\s]
 {
-	(@ c = a; a = b; b = c + b;)
+	(@ c = a; a = b; b += c;)
 	(a)
 }
 ```
