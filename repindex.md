@@ -7,7 +7,7 @@ The `repindex` tag outputs the current 0-based iteration of the current repeater
 ```
 
 ##Notes
-You may use the [`up`](up) tag to change the repeater that `repnum` refers to.
+You may use the [`up`](up) tag to change the repeater that `repindex` refers to.
 
 ##See also
 * [[rep]]
