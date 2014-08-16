@@ -13,10 +13,10 @@ Available operations in order of descending precedence:
 |Symbol|Description|Example|
 |:--------|--------------------------------------------|---------------------|
 |`(  )`|Group. Treats the contents as a single value in the parent expression.|`2 * (a + b)`|
-|`++` *(postfix)*|Post-Increment. Returns a variable's value, then increments it.|`a = x++`|
-|`--` *(postfix)*|Post-Decrement. Returns a variable's value, then decrements it.|`b = y--`|
-|`++` *(prefix)*|Pre-Increment. Adds 1 to a variable, then returns it.|`c = 2 * ++d`|
-|`--` *(prefix)*|Pre-Decrement. Subtracts 1 from a variable, then returns it.|`--a + 4`|
+|`++` *(postfix)*|Returns a variable's value, then increments it.|`a = x++`|
+|`--` *(postfix)*|Returns a variable's value, then decrements it.|`b = y--`|
+|`++` *(prefix)*|Adds 1 to a variable, then returns it.|`c = 2 * ++d`|
+|`--` *(prefix)*|Subtracts 1 from a variable, then returns it.|`--a + 4`|
 |`^`|Exponent. Raises a value to the specified power.|`x ^ 2`|
 |`*`|Calculates the product of two values.|`10 * a`|
 |`%`|Calculates the modulus (remainder) of two values.|`10 % 3`|
