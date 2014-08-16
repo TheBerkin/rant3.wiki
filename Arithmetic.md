@@ -23,7 +23,7 @@ Available operations in order of descending precedence:
 |`/`|Calculates the quotient of two values.|`a / 10`|
 |`-`|Subtracts one value from another.|`c - 2`|
 |`+`|Adds two values together.|`d + 3`|
-|`=`|Assignment. Sets the value of a variable to the expression on the right.|`y = 3`|
+|`=`|Assignment.|`y = 3`|
 
 ##Variables
 Variables can be created inside statements and expressions in order to store values for multiple uses, inside and outside the scope of the expression or statement. Variables can contain letters, numbers, and underscores. A variable cannot start with a number, and must contain at least one letter or underscore in order to be recognized as a variable by Manhood.
