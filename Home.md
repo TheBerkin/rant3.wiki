@@ -5,6 +5,7 @@
 * [[Tags]]
 * [[Blocks]]
 * [[Queries]]
+* [[Arithmetic]]
 * [[Escape sequences]]
 * [[Comments]]
 
