@@ -1,6 +1,14 @@
 **Manhood** is a multi-paradigm templating language designed for introducing randomized variations into textual output.
 
-##Overview and terminology
+##Main articles
+* Manhood .NET API
+* [[Tags]]
+* [[Blocks]]
+* [[Queries]]
+* [[Escape sequences]]
+* [[Comments]]
+
+##Overview
 A program written in Manhood is henceforth known as a 'pattern'. Patterns are composed of five main components:
 
 ###Text
@@ -76,14 +84,6 @@ Manhood arithmetic is separated into two types:
 
 * **Statements**: Useful for defining variables. These don't write to the output, and they can contain multiple expressions, separated by semicolons `;`. Statements are denoted by an `@` symbol at the beginning of the expression. Example: `(@a = 42)`
 * **Expressions**: When these are evaluated, the results are inserted into the output. For example, `(2 + 2)` will print `4`.
-
-##Documentation
-* Manhood .NET API
-* [[Escape sequences]]
-* [[Comments]]
-* [[Tags]]
-* [[Blocks]]
-* [[Queries]]
 
 ##Tutorials
 
