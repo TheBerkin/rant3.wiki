@@ -7,10 +7,6 @@
 * [[match]]
 * [[cut]]
 
-#####Arithmetic
-* [[math]]
-* [[calc]]
-
 #####Output Conditionals
 * [[alt]]
 * [[any]]
