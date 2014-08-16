@@ -6,9 +6,9 @@ There are two kinds of arithmetic in Manhood:
 * **Expressions**: Expressions, when evaluated, print their result to the output. An expression such as `(2 + 2)` will print 4, while something like `(2 * [num 0/10])` will print any even number between 0 and 20.
 * **Statements**: These do not affect the output, and can contain more than one statement. Each statement must  end with a semicolon `;`, though this is optional on the last one in the set. Their non-returning property makes them idea for defining variables. An expression can be marked as a statement by placing an `@` symbol right after the first opening parenthesis. Example: `(@myVar = 20; myOtherVar = 42;)`
 
-##Operations
+##Operators
 
-Available operations in order of descending precedence:
+Available operators in order of descending precedence:
 
 |Symbol|Description|Example|
 |:--------|--------------------------------------------|---------------------|
