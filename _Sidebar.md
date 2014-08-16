@@ -93,7 +93,7 @@
 * [[step]]
 * [[desync]]
 
-#####Output control
+#####Channels
 * [[out]]
 * [[dump]]
 
