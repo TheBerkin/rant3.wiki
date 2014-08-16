@@ -100,7 +100,7 @@
 #####Debugging
 * [[return]]
 
-###Queries
+###[[Queries]]
 #####Filters
 * [[in]]
 * [[notin]]
