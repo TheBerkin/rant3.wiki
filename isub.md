@@ -4,7 +4,7 @@ The `isub` tag defines a subroutine similarly to how `sub` does, except it uses 
 ```
 [isub <sub_header>/<sub_body>]
 ```
-* `sub_header` *(Interpreted)*: The name of the subroutine, optionally followed by a list of parameters separated by spaces. See the "Header formatting" section [here](sub) for details.
+* `sub_header` *(Interpreted)*: The name of the subroutine, optionally followed by a list of parameters separated by spaces. See the "Header formatting" section [here](sub#header-formatting) for details.
 * `sub_body` *(Interpreted)*: The pattern to generate the subroutine code with.
 
 ##Usage
