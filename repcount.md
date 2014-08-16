@@ -26,6 +26,9 @@ Iteration 9 of 10...
 Iteration 10 of 10...
 ```
 
+##Notes
+You may use the [`up`](up) tag to change the repeater that `repnum` refers to.
+
 ##See also
 * [[rep]]
 * [[repnum]]
