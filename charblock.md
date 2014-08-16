@@ -12,7 +12,7 @@ This example outputs a series of vowels using `charblock`.
 ```
 [rep 16][charblock aeiou]
 ```
-####Output
+######Output
 ```
 aoeiaoeeaiuieoai
 ```
