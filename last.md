@@ -2,10 +2,9 @@ The `last` tag is used within repeaters to evaluate an expression only if the cu
 
 ##Syntax
 ```
-#!text
-[last <expression>]
+[last <pattern>]
 ```
-* `expression` *(Constant)*: The expression to evaluate if the current iteration is the last.
+* `pattern` *(Constant)*: The expression to evaluate if the current iteration is the last.
 
 ##Usage
 The following example shows how the `last` tag can be used to insert an "and" before the last item in a list.
