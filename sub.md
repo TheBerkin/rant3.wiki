@@ -31,7 +31,6 @@ The simplest way to demonstrate the functionality of subroutines is by using one
 ```
 [sub hello/Hello from Manhood!]
 [$hello]
-
 ```
 
 **Output**
