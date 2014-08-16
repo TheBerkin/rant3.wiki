@@ -7,7 +7,7 @@
 * [[match]]
 * [[cut]]
 
-#####Output Conditionals
+#####Quantifiers
 * [[alt]]
 * [[any]]
 
