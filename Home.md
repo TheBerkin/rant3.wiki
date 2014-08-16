@@ -1,7 +1,7 @@
 **Manhood** is a multi-paradigm templating language designed for introducing randomized variations into textual output.
 
 ##Overview and terminology
-A program written in Manhood is henceforth known as a 'pattern'. Patterns are composed of four main components:
+A program written in Manhood is henceforth known as a 'pattern'. Patterns are composed of five main components:
 
 ###Text
 Any regular text inserted outside of reserved Manhood tokens are printed exactly as they are written. This is a valid Manhood pattern:
@@ -68,6 +68,15 @@ Queries can include filtering parameters to make searching more specific. They c
     with (gun|rifle|pistol)
 >
 ```
+
+###[[Arithmetic]]
+Manhood supports basic arithmetic functionality, which can be used to provide extra dynamics to tag arguments and the output itself. Arithmetic operations are enclosed in parentheses `( ... )`. They may include inlined tags and blocks, which are interpreted before evaluation.
+
+Manhood arithmetic is separated into two types:
+
+* **Statements**: Useful for defining variables. These don't write to the output, and they can contain multiple expressions, separated by semicolons `;`. Statements are denoted by an `@` symbol at the beginning of the expression. Example: `(@a = 42)`
+* **Expressions**: When these are evaluated, the results are inserted into the output. For example, `(2 + 2)` will print `4`.
+
 ##Documentation
 * Manhood .NET API
 * [[Escape sequences]]
