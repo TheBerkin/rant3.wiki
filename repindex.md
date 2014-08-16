@@ -6,6 +6,9 @@ The `repindex` tag outputs the current 0-based iteration of the current repeater
 [ri]
 ```
 
+##Notes
+You may use the [`up`](up) tag to change the repeater that `repnum` refers to.
+
 ##See also
 * [[rep]]
 * [[repnum]]
