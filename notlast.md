@@ -1,4 +1,4 @@
-The `notlast` tag is used within repeaters to evaluate an pattern only if the current iteration is *not* the last one.
+The `notlast` tag is used within repeaters to evaluate a pattern only if the current iteration is *not* the last one.
 
 ##Syntax
 ```
