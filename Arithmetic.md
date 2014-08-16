@@ -12,7 +12,7 @@ Available operations in order of descending precedence:
 
 |Symbol|Description|Example|
 |:--------|--------------------------------------------|---------------------|
-|`( ... )`|Group. Treats the contents as a single value in the parent expression.|`2 * (a + b)`|
+|`(  )`|Group. Treats the contents as a single value in the parent expression.|`2 * (a + b)`|
 |`++` *(postfix)*|Post-Increment. Returns a variable's value, then adds 1 to the variable.|`a = x++`|
 |`--` *(postfix)*|Post-Decrement. Returns a variable's value, then subtracts 1 from the variable.|`b = y--`|
 |`++` *(prefix)*|Pre-Increment. Adds 1 to a variable, then returns it.|`c = 2 * ++d`|
