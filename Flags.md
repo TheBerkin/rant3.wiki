@@ -1,0 +1,1 @@
+Flags are boolean values which are globally stored by a `ManhoodContext` object. They can be defined, undefined, and used to control the flow of patterns.
