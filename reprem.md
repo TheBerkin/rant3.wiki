@@ -26,6 +26,9 @@ This example shows how the value of `reprem` changes throughout a repeater's lif
 0 left of 10...
 ```
 
+##Notes
+You may use the [`up`](up) tag to change the repeater that `reprem` refers to.
+
 ##See also
 * [[rep]]
 * [[repnum]]
