@@ -2,3 +2,9 @@ Flags are boolean values that are globally stored by a `ManhoodContext` object. 
 
 ##Flag tags
 Tags which are involved with using and manipulating flags:
+
+* [[define]]
+* [[undef]]
+* [[ifdef]]
+* [[ifndef]]
+* [[else]]
