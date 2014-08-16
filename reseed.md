@@ -6,3 +6,6 @@ The `reseed` tag is used to reassign the seed on a previously created block sync
 ```
 * `id` *(Interpreted)*: The ID of the synchronizer to be reseeded.
 * `seed` *(Interpreted)*: The seed to assign to the synchronizer.
+
+##See also
+* [[reset]]
