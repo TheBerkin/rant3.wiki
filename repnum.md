@@ -23,8 +23,8 @@ This example will print numbers through 1 to 10 to the output.
 You may use the [`up`](up) tag to change the repeater that `repnum` refers to.
 
 ##See also
-* **[rep](rep)**
-* **[repindex](repindex)**
-* **[reprem](reprem)**
-* **[repcount](repcount)**
-* **[repdepth](repdepth)**
+* [[rep]]
+* [[repindex]]
+* [[repnum]]
+* [[repcount]]
+* [[repdepth]]
