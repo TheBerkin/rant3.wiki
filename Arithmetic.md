@@ -25,6 +25,12 @@ Available operators in order of descending precedence:
 |`+`|Adds two values together.|`d + 3`|
 |`=`|Assignment.|`y = 3`|
 |`$=`|Swap two variables' values, return the right side value.|`a $= b`|
+|`+=`|Addition assignment.|`x += y`|
+|`-=`|Subtraction assignment.|`x -= y`|
+|`*=`|Multiplication assignment.|`x *= y`|
+|`/=`|Division assignment|`x /= y`|
+|`%=`|Modulo assignment.|`x %= y`|
+|`^=`|Power assignment.|`x ^= y`|
 
 ##Variables
 Variables can be created inside statements and expressions in order to store values for multiple uses, inside and outside the scope of the expression or statement. Variables can contain letters, numbers, and underscores. A variable cannot start with a number, and must contain at least one letter or underscore in order to be recognized as a variable by Manhood.
