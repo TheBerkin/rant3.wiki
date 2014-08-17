@@ -47,6 +47,7 @@ Dorsey, Fisher, Brenton, Burton
 
 To the `lstblock` tag, the list looks like `{Dorsey|Fisher|Brenton|Burton}`. Since the names were interpreted upon being added (thanks to [`lstblocki`](lstblocki)), the names will be the same every time the items are accessed. This features makes lists handy for storing sets of commonly used strings, such as character names.
 
+##Example
 To understand further how lists behave, consider this example, where a list object is enumerated every time something is added to it:
 ######Code
 ```
