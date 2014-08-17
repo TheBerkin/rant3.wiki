@@ -85,7 +85,3 @@ Manhood arithmetic is separated into two types:
 
 * **Statements**: Useful for defining variables. These don't write to the output, and they can contain multiple expressions, separated by semicolons `;`. Statements are denoted by an `@` symbol at the beginning of the expression. Example: `(@a = 42)`
 * **Expressions**: When these are evaluated, the results are inserted into the output. For example, `(2 + 2)` will print `4`.
-
-##Tutorials
-
-TODO
