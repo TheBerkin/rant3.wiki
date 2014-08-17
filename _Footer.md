@@ -1,1 +1,1 @@
-####{ **[Main Page](Home)** | **[[Tags]]** | **[[Blocks]]** | **[[Queries]]** | **[[Arithmetic]]** }
+{ **[Main Page](Home)** | **[[Tags]]** | **[[Blocks]]** | **[[Queries]]** | **[[Arithmetic]]** }
