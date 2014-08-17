@@ -1,4 +1,4 @@
-Manhood supports evaluation of basic mathematical expressions and statements. All arithmetic operations are enclosed in parentheses `( ... )`. Elements such as tags or blocks may be included in arithmetic statements and expressions; they will be interpreted down to their outputs before any mathematical operations are performed.
+Manhood can evaluate basic mathematical expressions and statements. All arithmetic operations are enclosed in parentheses `( ... )`. Elements such as tags or blocks may be included in arithmetic statements and expressions; they will be interpreted down to their outputs before any mathematical operations are performed.
 
 ##Types
 There are two kinds of arithmetic in Manhood:
