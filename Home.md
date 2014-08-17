@@ -12,7 +12,7 @@
 ##Overview
 A program written in Manhood is henceforth known as a 'pattern'. Patterns are composed of five main components:
 
-###Text
+###Plaintext
 Any regular text inserted outside of reserved Manhood tokens are printed exactly as they are written. This is a valid Manhood pattern:
 ```
 Hello, world!
