@@ -3,6 +3,6 @@ The `lstblock` tag reads the specified list object as a block. This will consume
 ##Syntax
 ```
 [lstblock <name>]
-[lblk <name]
+[lblk <name>]
 ```
 * `name` *(Interpreted)*: The name of the list.
