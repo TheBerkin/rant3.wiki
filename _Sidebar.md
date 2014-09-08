@@ -1,10 +1,11 @@
-###Tags
+##Manhood
+###Blocks
+
+###Function tags
 #####Formatting
 * [[caps]]
-* [[fuse]]
-* [[replace]]
-* [[replacei]]
 * [[match]]
+* [[group]]
 * [[cut]]
 
 #####Quantifiers
@@ -76,12 +77,7 @@
 * [[lstcount]]
 
 #####[[Subroutines]]
-* [[call]]
-* [[icall]]
-* [[sub]]
-* [[isub]]
 * [[arg]]
-* [[evalarg]]
 
 #####Synchronization
 * [[br]]
@@ -96,18 +92,3 @@
 #####Channels
 * [[out]]
 * [[dump]]
-
-#####Debugging
-* [[return]]
-
-###[[Queries]]
-#####Filters
-* [[in]]
-* [[notin]]
-* [[onlyin]]
-* [[for]]
-* [[with]]
-* [[without]]
-
-#####Modifiers
-* [[-pat]]
