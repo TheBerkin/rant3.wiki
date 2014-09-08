@@ -1,12 +1,12 @@
 ##Manhood
-* **[[Blocks]]**
-* **[[Tags]]**
+* [[Blocks]]
+* [[Tags]]
     * [[Functions]]
     * [[Metapatterns]]
     * [[Subroutines]]
     * [[Replacers]]
-* **[[Constants]]**
-* **[[Arithmetic]]**
-* **[[Queries]]**
-* **[[Escape sequences]]**
-* **[[Comments]]**
+* [[Constants]]
+* [[Arithmetic]]
+* [[Queries]]
+* [[Escape sequences]]
+* [[Comments]]
