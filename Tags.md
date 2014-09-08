@@ -43,11 +43,18 @@ Replacer tags take on the following syntax:
 [[Subroutines]] allow patterns to define and run custom functions. As such, two types of subroutine tags exist: definitions and calls.
 
 ###Definition syntax
-```
-[$[name]:code]
-[$[name:param1]:code]
-[$[name:param1;param2...]:code]
-```
+
+    [$[name]:
+        code
+    ]
+
+    [$[name:param1]:
+        code
+    ]
+
+    [$[name:param1;param2...]:
+        code
+    ]
 
 ###Call syntax
 ```
