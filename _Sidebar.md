@@ -9,3 +9,4 @@
 * [[Arithmetic]]
 * [[Queries]]
 * [[Escape sequences]]
+* [[Comments]]
