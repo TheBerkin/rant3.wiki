@@ -1,135 +1,57 @@
-Tags provide the majority of functionality in Manhood. They perform various tasks, from applying formatting to text to synchronizing block selections.
+Tags provide the majority of functionality in Manhood. All tags are surrounded by square brackets `[ ]`.
 
-##Format
-All tags use one of the following formats:
+##Types
+There are several different kinds of tags:
+
+###Functions
+[Function](Functions) tags are predefined by the engine and perform various tasks.
+
+All function tags use one of the following formats:
 ```
 [tagname]
 
-[tagname arg]
+[tagname:arg1]
 
-[tagname arg1/arg2/...]
+[tagname:arg1;arg2;...]
 ```
 
-##Usage
-Tags may be inlined in the middle of text or placed on their own line. They can go anywhere you want, and will only activate once the interpreter reads up to the place the tag resides. Here are a couple of examples to illustrate this:
+###Metapatterns
+[[Metapatterns]] are patterns that generate patterns. The generated pattern is then executed by the engine and provides the final output.
+
+Metapatterns begin with a question mark `?` followed by the desired code.
 
 ```
-[caps lower]This is in lowercase. [caps upper]This is in uppercase!
-```
-```
-[rep 10]
-[sep ,\s]
-{<noun.plural>}!
+[?...]
 ```
 
-**Output**
+These have many interesting uses, including but not limited to code generation, deferred code, dynamic query filters, and self-modification.
+
+Below is an example of a metapattern that generates a query for a noun. The query has a 50% chance of choosing the `plural` subtype, and a 50% chance of not including any subtype at all.
+```
+[?\<noun{|.plural}\>]
+```
+This metapattern will generate either `<noun>` or `<noun.plural>`.
+
+##Replacers
+[[Replacers]] allow patterns to use [[regular expressions]] to replace parts of a string with other text before printing it to the output.
+
+Replacer tags take on the following syntax:
+```
+[/regex/:input;replacement]
+```
+##Subroutines
+[[Subroutines]] allow patterns to define and run custom functions. As such, two types of subroutine tags exist: definitions and calls.
+
+###Definition syntax
+```
+[$[name]:code]
+[$[name:param1]:code]
+[$[name:param1;param2...]:code]
 ```
 
-toilets, robots, cocktails, men, motorcycles, velociraptors, cannons, bread, boots, enigmas!
+###Call syntax
 ```
-
-##List of tags
-
-###Formatting
-
-* **[caps](caps)**
-* **[fuse](fuse)**
-* **[replace](replace)**
-* **[match](match)**
-* **[cut](cut)**
-
-###Output Conditionals
-* **[alt](alt)**
-* **[any](any)**
-
-###Flags
-* **[define](define)**
-* **[undef](undef)**
-* **[ifdef](ifdef)**
-* **[ifndef](ifndef)**
-* **[else](else)**
-
-###Generators
-
-* **[num](num)**
-* **[string](string)**
-
-###Weighted selection
-* **[pick](pick)**
-* **[to](to)**
-* **[past](past)**
-
-###Block attributes
-
-* **[sync](sync)**
-* **[chance](chance)**
-* **[rep](rep)**
-* **[sep](sep)**
-* **[rs](rs)**
-* **[before](before)**
-* **[after](after)**
-
-###Context level manipulation
-* **[up](up)**
-
-###Repeater conditionals
-* **[even](even)**
-* **[odd](odd)**
-* **[first](first)**
-* **[last](last)**
-* **[notfirst](notfirst)**
-* **[notlast](notlast)**
-* **[middle](middle)**
-* **[notmiddle](notmiddle)**
-
-###Repeater stats
-* **[repnum](repnum)**
-* **[repindex](repindex)**
-* **[repcount](repcount)**
-* **[reprem](reprem)**
-* **[repdepth](repdepth)**
-
-###Lists
-* **[lst](lst)**
-* **[lstadd](lstadd)**
-* **[lstaddi](lstaddi)**
-* **[lstclear](lstclear)**
-* **[lstpop](lstpop)**
-* **[lstpopi](lstpopi)**
-* **[lstpeek](lstpeek)**
-* **[lstpeeki](lstpeeki)**
-* **[lstget](lstget)**
-* **[lstgeti](lstgeti)**
-* **[lstremove](lstremove)**
-* **[lstblock](lstblock)**
-* **[lstcopy](lstcopy)**
-* **[lstcount](lstcount)**
-
-###Subroutines
-
-* **[call](call)**
-* **[icall](icall)**
-* **[sub](sub)**
-* **[isub](isub)**
-* **[arg](arg)**
-* **[evalarg](evalarg)**
-
-###Synchronization
-
-* **[br](br)**
-* **[ub](ub)**
-* **[reseed](reseed)**
-* **[reset](reset)**
-* **[pin](pin)**
-* **[unpin](unpin)**
-* **[step](step)**
-* **[desync](desync)**
-
-###Output control
-
-* **[out](out)**
-* **[dump](dump)**
-
-###Debugging
-
-* **[return](return)**
+[$name]
+[$name:arg1]
+[$name:arg1;arg2;...]
+```
