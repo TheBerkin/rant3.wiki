@@ -20,9 +20,9 @@ Hello, world!
 This simply outputs "Hello, world!" when run.
 
 ###[Tags](Tags)
-Tags are functions that can be inlined and change how the pattern is interpreted. Tags are defined inside of brackets (`[ ]`). There are several kinds of tags: Functions, metapatterns, replacers, and subroutines.
+Tags are functions that can be inlined and change how the pattern is interpreted. Tags are defined inside of brackets (`[ ]`). There are several kinds of tags: [[functions]], [[metapatterns]], [[replacers]], and [[subroutines]].
 
-Here is an example of a tag that changes capitalization.
+Here is an example of a function tag that changes capitalization.
 ```
 [caps:proper]the quick brown fox jumps over the lazy dog.
 ```
