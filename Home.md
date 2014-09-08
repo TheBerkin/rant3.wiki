@@ -1,4 +1,4 @@
-**Manhood** is a multi-paradigm templating language designed for introducing randomized variations into textual output.
+**Manhood** is a templating language designed for adding rich variations to text.
 
 ##Main articles
 * Manhood .NET API
@@ -22,11 +22,11 @@ This simply outputs "Hello, world!" when run.
 ###[Tags](Tags)
 Tags are predefined functions that can be inlined and change how the pattern is interpreted. Tags are defined inside of brackets (`[ ]`). The first word that appears inside of a tag specifies what function the tag performs. For example, the `caps` tag will change how text is capitalized following the tag:
 ```
-[caps lower]I Am Speaking Softly. [caps upper]I Am yelling Loudly!
+[caps:proper]the quick brown fox jumps over the lazy dog.
 ```
 This produces the following:
 ```
-i am speaking softly. I AM YELLING LOUDLY!
+The Quick Brown Fox Jumps Over The Lazy Dog.
 ```
 ###[Blocks](Blocks)
 
@@ -50,8 +50,10 @@ You can also place block options on different lines and indent them. Here's the 
 ```
 {
     Option A
-    |Option B
-    |Option C
+    |
+    Option B
+    |
+    Option C
 }
 ```
 ###[Queries](Queries)
@@ -68,13 +70,13 @@ I could really use a nuclear missile right now.
 
 Queries can include filtering parameters to make searching more specific. They can also pick a certain version of a word, like the past tense of a verb or the plural of a noun. Here are a few examples:
 ```
-<verb.ing in violent>
+<verb.ing-violent>
 <noun.plural>
-<adj in appearance/without \->
+<adj-appearance?!/\-/>
 <noun.plural
-    in long/
-    in weapon/
-    with (gun|rifle|pistol)
+    -long
+    -weapon
+    ?/(gun|rifle|pistol)/
 >
 ```
 
