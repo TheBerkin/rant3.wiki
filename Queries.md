@@ -2,7 +2,12 @@ Queries are a feature of Manhood that allow the incorporation of dictionaries in
 
 ##Syntax
 ```
-<name[.subtype][$] [-[!]class [|class2|...]] [?/whitelist/] [?!/blacklist/] ... [::carrier]>
+<name[.subtype][$]
+    [-[!]class [|class2|...]]
+    [?/whitelist/]
+    [?!/blacklist/]
+    [::carrier]
+>
 ```
 
 Optional parameters are outlined in square brackets.
@@ -87,6 +92,8 @@ This results in more accurate (albeit occasionally silly) output.
 ##Carriers
 
 Quite often, words need to be reused in multiple places. A good example of this is a person's name, especially in dialogue. In queries, this can be done using the carrier operator (`::`). All you need is a name to identify the word you want to carry over. It can then be accessed in multiple queries using the same carrier name (given they have *exactly* the same search criteria).
+
+**Note:** The carrier must be the last argument in a query.
 
 Carrier behavior can be easily demonstrated with a repeating block:
 
