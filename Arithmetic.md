@@ -55,7 +55,7 @@ A more practical example of variable usage can be seen in the Fibonacci sequence
 	b = 1;
 )
 
-[rep 24][sep ,\s]
+[rep:24][sep:,\s]
 {
 	(@ c = a; a = b; b += c;)
 	(a)
@@ -69,7 +69,7 @@ A more practical example of variable usage can be seen in the Fibonacci sequence
 Before an expression is evaluated, it is interpreted as a pattern. This means that any regular Manhood code can be used in an expression to generate numbers or operators. To demonstrate how this works, consider the following example:
 
 ```
-[rep 10][sep ,\s]
+[rep:10][sep:,\s]
 {
 	(2 * [repnum])
 }
