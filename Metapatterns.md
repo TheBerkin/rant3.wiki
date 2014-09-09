@@ -1,4 +1,4 @@
-Metapatterns are a tag type that execute a provided pattern, and then execute the result as a pattern.
+Metapatterns are a tag type that executes a provided pattern, and then execute the result as a pattern.
 
 ##Syntax
 A metapattern is created by placing code inside square brackets, prefixed with a question mark `?`.
