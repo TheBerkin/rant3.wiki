@@ -22,6 +22,7 @@ Optional parameters are outlined in square brackets.
 |<code>&#124;</code>|OR class operator|<code>&lt;noun-tool&#124;weapon&gt;</code>|
 |`?`|Whitelist regex|`<verb?/ize$/>`|
 |`?!`|Blacklist regex|`<adj?!/ish$/>`|
+|`::`|Carrier operator|`<name-male::a>`|
 
 ##Subtypes
 
