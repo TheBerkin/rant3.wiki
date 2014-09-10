@@ -6,7 +6,7 @@ Literals are defined by placing characters inside quotation marks.
 "The [[[symbols]]] in this \constant\ (will not) be <parsed>."
 ```
 
-Quotation marks inside of a literal are represented by two consecutive quotation marks.
+Quotation marks inside of a constant are represented by two consecutive quotation marks.
 ```
 "Here are some ""quotes"" inside a constant."
 ```
