@@ -4,6 +4,7 @@ The `even` function evaluates a pattern if the current repeater iteration is an 
 ```
 [even: @pattern]
 ```
+###Parameters
 * **pattern**: The pattern to evaluate if the condition is met.
 
 ##Usage
