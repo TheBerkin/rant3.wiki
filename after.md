@@ -6,8 +6,8 @@ The `after` function specifies a pattern that will be evaluated after each repet
 ```
 ###Parameters
 |Name|Description|
-|----|-----------|
-|```postfix-pattern```|The pattern to evaluate after the content of the block element.|
+|------|-----------|
+|`postfix-pattern`|The pattern to evaluate after the content of the block element.|
 
 ##Usage
 This example demonstrates how to emulate the behavior of the [[sep]] function using `after`.
