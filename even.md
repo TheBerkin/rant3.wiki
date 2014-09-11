@@ -1,20 +1,16 @@
-The `even` tag is used inside repeaters to evaluate an expression if the current iteration is an even number.
+The `even` function evaluates a pattern if the current repeater iteration is an even number.
 
 ##Syntax
 ```
-[even <pattern>]
+[even: @pattern]
 ```
-* `pattern` *(Constant)*: The expression to evaluate if the condition is met.
+* **pattern**: The pattern to evaluate if the condition is met.
 
 ##Usage
 The following pattern demonstrates the behavior of `even` by displaying whether each iteration is odd or even.
-
-**Code**
 ```
-[rep 25][sep \n]{[repnum] is [even even][odd odd].}
+[rep:25][sep:\n]{[repnum] is [even:even][odd:odd].}
 ```
-
-**Output**
 ```
 1 is odd.
 2 is even.
