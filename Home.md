@@ -15,7 +15,7 @@ Tags are functions that can be inlined and change how the pattern is interpreted
 
 Here is an example of a function tag that changes capitalization.
 ```
-[caps:proper]the quick brown fox jumps over the lazy dog.
+[caps:word]the quick brown fox jumps over the lazy dog.
 ```
 Running this code produces the following:
 ```
