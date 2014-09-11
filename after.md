@@ -2,7 +2,7 @@ The `after` function specifies a pattern that will be evaluated after each repet
 
 ##Syntax
 ```
-[after: pattern]
+[after: @pattern]
 ```
 ###Parameters
 |Name|Description|
