@@ -1,4 +1,4 @@
-Tags provide the majority of functionality in Manhood. All tags are surrounded by square brackets `[ ]`.
+Tags provide the majority of functionality in Manhood. There are several different kinds of tags that each perform a different job. All tag types are surrounded by square brackets `[ ]`.
 
 ##Types
 There are several different kinds of tags:
