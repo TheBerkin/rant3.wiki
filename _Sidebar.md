@@ -5,6 +5,7 @@
     * [[Query class]]
 * [[Output]]
 * [[Exceptions]]
+
 ###Language
 * [[API Overview]]
 * [[Blocks]]
