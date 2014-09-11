@@ -6,7 +6,7 @@ The `arg` function allows access to arguments inside the body of a subroutine. I
 ```
 ###Parameters
 |Name|Description|
-|-|-|
+|----|-----------|
 |`arg-name`|The name of the argument to access.|
 
 ##Example
