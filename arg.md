@@ -23,8 +23,3 @@ Output:
 ```
 Hello, Berkin!
 ```
-
-##See also
-* [[evalarg]]
-* [[sub]]
-* [[call]]
