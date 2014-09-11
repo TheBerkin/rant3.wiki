@@ -7,7 +7,6 @@
 * [[Exceptions]]
 
 ###Language
-* [[API Overview]]
 * [[Blocks]]
 * [[Tags]]
     * [[Functions]]
