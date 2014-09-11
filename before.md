@@ -5,8 +5,7 @@ The `before` function specifies a pattern that will be evaluated before each rep
 [before: @pattern]
 ```
 ###Parameters
-* **pattern**
-    The pattern to evaluate before the next block item.
+* **pattern**: The pattern to evaluate before the next block item.
 
 ##Usage
 The following example shows a simple pattern that places a hyphen before each letter in the block.
