@@ -16,8 +16,6 @@ The following example demonstrates the usage of `arg` in a simple subroutine tha
 
 [$greet:Berkin]
 ```
-
-Output:
 ```
 Hello, Berkin!
 ```
