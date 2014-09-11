@@ -4,6 +4,7 @@ The `first` function evaluates a pattern if the current repeater iteration is th
 ```
 [first: @pattern]
 ```
+###Parameters
 * **pattern**: The pattern to evaluate if the current iteration is the first.
 
 ##See also
