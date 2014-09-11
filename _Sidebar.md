@@ -3,8 +3,8 @@
 * [[Vocabulary]]
     * [[IVocabulary interface]]
     * [[Query class]]
-* [[Output class]]
-* [[ManhoodException]]
+* [[Handling output]]
+* [[Syntax errors]]
 
 ###Language
 * [[Blocks]]
