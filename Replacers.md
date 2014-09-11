@@ -7,6 +7,9 @@ Replacers are syntactically similar to [[functions]] in that they start with a i
 [/regex/: input; @replacement]
 ```
 
+##Accessing matches and groups
+The [[match]] and [[group]] tags may be used in the replacement pattern of a replacer to access the current match string and capturing group values.
+
 ##Examples
 **Replace all vowels in a sentence with a random vowel**
 ```
