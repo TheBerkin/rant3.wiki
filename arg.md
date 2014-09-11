@@ -1,24 +1,25 @@
-The `arg` tag is used to access arguments inside the body of a subroutine. It retrieves the argument with the specified name and inserts its value into the output.
+The `arg` function allows access to arguments inside the body of a subroutine. It retrieves the argument with the specified name and inserts its value into the output. If the argument is marked as non-interpreted, it will interpret the argument and return the output.
 
 ##Syntax
 ```
-[arg <arg_name>]
+[arg: arg-name]
 ```
-* `arg_name` *(Interpreted)*: The name of the argument to access.
+###Parameters
+|Name|Description|
+|-|-|
+|`arg-name`|The name of the argument to access.|
 
 ##Example
-The following example demonstrates the usage of `arg` in a simple subroutine which takes a name and prints a greeting:
-
-**Code**
+The following example demonstrates the usage of `arg` in a simple subroutine that takes a name and prints a greeting:
 ```
-[sub greet @name/
-    Hello, [arg name]!
+[$[greet:name]:
+    Hello, [arg:name]!
 ]
 
-[$greet Berkin]
+[$greet:Berkin]
 ```
 
-**Output**
+Output:
 ```
 Hello, Berkin!
 ```
