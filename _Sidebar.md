@@ -1,7 +1,9 @@
 ##Manhood
+* [[API Overview]]
 * [[Blocks]]
 * [[Tags]]
     * [[Functions]]
+        * [[List of functions]]
     * [[Metapatterns]]
     * [[Subroutines]]
     * [[Replacers]]
