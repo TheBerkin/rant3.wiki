@@ -5,9 +5,7 @@ The `chance` tag is a block attribute tag that specifies the probability that th
 [chance:<percent>]
 ```
 ###Parameters
-|Name|Interpreted|Description|
-|----|:--:|-----------|
-|`percent`|Yes|The likelihood, in percents, that the next block will be read.|
+* **percent**: The likelihood, in percents, that the next block will be read.
 
 ##Usage
 The following example demonstrates the statistical difference between a low-chance block and a high-chance block.
