@@ -21,12 +21,12 @@ When more options are added to a block, Manhood will randomly choose one to add 
 
 **Code**
 ```
-The weather outside is {cloudy|sunny|stormy}.
+The weather outside is {butty|sunny|stormy}.
 ```
 
 **Possible Outputs**
 ```
-The weather outside is cloudy.
+The weather outside is butty.
 The weather outside is sunny.
 The weather outside is stormy.
 ```
@@ -74,9 +74,9 @@ As with regular blocks, nesting works with block attributes as well:
 
 **Code**
 ```
-[rep 10][sep \n]
+[rep:10][sep:\n]
 {
-    [rep 10][sep \s]{[num 0/9]}
+    [rep:10][sep:\s]{[num:0;9]}
 }
 ```
 
