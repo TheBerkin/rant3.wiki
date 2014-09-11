@@ -1,5 +1,3 @@
-This page goes over basic usage of the Manhood API in C#, and provides further reading on different parts of the API.
-
 ##Basic setup
 A simple REPL (Read-Evaluate-Print Loop) can be set up in a few lines of code. Create a new console application and use the following code in your `Main` method:
 ```cs
