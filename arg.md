@@ -5,9 +5,7 @@ The `arg` function allows access to arguments inside the body of a subroutine. I
 [arg: arg-name]
 ```
 ###Parameters
-|Name|Description|
-|----|-----------|
-|`arg-name`|The name of the argument to access.|
+* **arg-name**: The name of the argument to access.
 
 ##Example
 The following example demonstrates the usage of `arg` in a simple subroutine that takes a name and prints a greeting:
