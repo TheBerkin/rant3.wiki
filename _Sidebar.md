@@ -1,4 +1,4 @@
-##Manhood 4
+##Manhood
 * [[API Overview]]
 * [[Blocks]]
 * [[Tags]]
