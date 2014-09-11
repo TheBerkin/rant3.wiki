@@ -1,10 +1,10 @@
-The `first` tag is used within repeaters to evaluate an expression only if the current iteration is the first one.
+The `first` function evaluates a pattern if the current repeater iteration is the first one.
 
 ##Syntax
 ```
-[first <pattern>]
+[first: @pattern]
 ```
-* `pattern` *(Constant)*: The expression to evaluate if the current iteration is the first.
+* **pattern**: The pattern to evaluate if the current iteration is the first.
 
 ##See also
 * [[rep]]
