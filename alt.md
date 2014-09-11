@@ -1,19 +1,22 @@
-The `alt` tag provides alternate output when a primary expression outputs nothing.
+The `alt` function provides alternate output when a primary expression outputs nothing.
 
 ##Syntax
 ```
-[alt <primary>/<alternate>]
+[alt @input; @alternate]
 ```
-* `primary` *(Constant)*: The first expression that will be interpreted.
-* `alternate` *(Constant)*: The expression that will be interpreted if the first one outputs nothing.
+###Parameters
+|Name|Description|
+|----|-----------|
+|`input`|The pattern that will be run and analyzed for length.|
+|`alternate`|The alternate pattern that will be run if the input pattern prints nothing.|
 
-##Usage
-The following example demonstrates how an `alt` tag can be used to provide an alternate output when a block marked with a [`chance`](chance) attribute is skipped.
+##Example
+The following example demonstrates how `alt` can be used to provide an alternate output.
+```
+[alt [chance 90]{Hello, world!}/Goodbye, world!]
+```
 
-**Code**
-```
-[alt [chance 90]{Primary}/Alternate]
-```
+The pattern has a 90% chance of displaying `Hello, world!`, and a 10% chance of displaying `Goodbye, world!`.
 
 ##See also
 * **[any](any)**
