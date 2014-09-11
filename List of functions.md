@@ -5,10 +5,10 @@ This article lists all available functions in the Manhood language.
 
 |Name|Syntax|
 |:--:|-----------|
-|[[after]]|`[after: @postfix-pattern]`|
+|[[after]]|`[after: @pattern]`|
 |[[alt]]|`[alt: @input; @alternate]`|
 |[[arg]]|`[arg: arg-name]`|
-|[[before]]|`[before: @prefix-pattern]`|
+|[[before]]|`[before: @pattern]`|
 |[[chance]]|`[chance: percent]`|
 |[[close]]|`[close: channel-name]`|
 |[[desync]]|`[desync]`|
