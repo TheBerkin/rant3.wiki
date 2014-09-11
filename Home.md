@@ -1,14 +1,5 @@
 **Manhood** is a templating language designed for adding rich variations to text.
 
-##Main articles
-* Manhood .NET API
-* [[Tags]]
-* [[Blocks]]
-* [[Queries]]
-* [[Arithmetic]]
-* [[Escape sequences]]
-* [[Comments]]
-
 ##Overview
 A program written in Manhood is henceforth known as a 'pattern'. Patterns are composed of five main components:
 
