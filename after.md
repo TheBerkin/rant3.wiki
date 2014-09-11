@@ -1,17 +1,20 @@
-The `after` tag is a block attribute tag that specifies an pattern that will be evaluated after each repetition of the next block.
+The `after` function specifies a pattern that will be evaluated after each repetition of the next block.
 
 ##Syntax
 ```
-[after <pattern>]
+[after: pattern]
 ```
-* `pattern` *(Constant)*: The pattern to evaluate after the content of the block element.
+###Parameters
+|Name|Description|
+|----|-----------|
+|`pattern`|The pattern to evaluate after the content of the block element.|
 
 ##Usage
 This example demonstrates how to emulate the behavior of the [[sep]] tag using `after`.
 
 **Code**
 ```
-[rep 10][after [notlast ,\s]]{[repnum]}
+[rep:10][after:[notlast:,\s]]{[repnum]}
 ```
 
 **Output**
