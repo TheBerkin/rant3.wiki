@@ -10,7 +10,7 @@ The `after` function specifies a pattern that will be evaluated after each repet
 |`pattern`|The pattern to evaluate after the content of the block element.|
 
 ##Usage
-This example demonstrates how to emulate the behavior of the [[sep]] tag using `after`.
+This example demonstrates how to emulate the behavior of the [[sep]] function using `after`.
 
 **Code**
 ```
