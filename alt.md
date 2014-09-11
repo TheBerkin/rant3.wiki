@@ -5,10 +5,8 @@ The `alt` function provides alternate output when a primary expression outputs n
 [alt @input; @alternate]
 ```
 ###Parameters
-|Name|Description|
-|----|-----------|
-|`input`|The pattern that will be run and analyzed for length.|
-|`alternate`|The alternate pattern that will be run if the input pattern prints nothing.|
+* **input**: The pattern that will be run and analyzed for length.
+* **alternate**: The alternate pattern that will be run if the input pattern prints nothing.
 
 ##Example
 The following example demonstrates how `alt` can be used to provide an alternate output.
