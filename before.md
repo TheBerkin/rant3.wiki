@@ -12,8 +12,6 @@ The following example shows a simple pattern that places a hyphen before each le
 ```
 [rep:each][sync:_;ordered][sep:\n][before:-\s]{A|B|C|D|E|F|G|H|I|J|K|L|M|N|O|P|Q|R|S|T|U|V|W|X|Y|Z}
 ```
-
-Output:
 ```
 - A
 - B
