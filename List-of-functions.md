@@ -1,0 +1,37 @@
+This article lists all available functions in the Manhood language.
+
+#Functions
+*(An `@` in front of a parameter name indicates that the argument is not interpreted.)*
+
+|Name|Syntax|
+|:--:|-----------|
+|[[after]]|`[after: @postfix-pattern]`|
+|[[alt]]|`[alt: @input; @alternate]`|
+|[[arg]]|`[arg: arg-name]`|
+|[[before]]|`[before: @prefix-pattern]`|
+|[[chance]]|`[chance: percent]`|
+|[[close]]|`[close: channel-name]`|
+|[[desync]]|`[desync]`|
+|[[even]]|`[even: @pattern]`|
+|[[first]]|`[first: @pattern]`|
+|[[group]]|`[group: regex-group]`|
+|[[last]]|`[last: @pattern]`|
+|[[middle]]|`[middle: @pattern]`|
+|[[notfirst]]|`[notfirst: @pattern]`|
+|[[notlast]]|`[notlast: @pattern]`|
+|[[notmiddle]]|`[notmiddle: @pattern]`|
+|[[nth]]|`[nth: interval; offset; @pattern]`|
+|[[num]]|`[num: min; max]`|
+|[[numfmt]]|`[numfmt: format-name]`|
+|[[match]]|`[match]`|
+|[[odd]]|`[odd: @pattern]`|
+|[[out]]|`[out: channel-name; channel-visibility]`|
+|[[pin]]|`[pin: synchronizer-id]`|
+|[[rep]]|`[rep: repetitions]`|
+|[[repcount]]|`[repcount]`|
+|[[repindex]]|`[repindex]`|
+|[[repnum]]|`[repnum]`|
+|[[sep]]|`[sep: @separator]`|
+|[[step]]|`[step: synchronizer-id]`|
+|[[sync]]|`[sync: synchronizer-id; syncronizer-type]`|
+|[[unpin]]|`[unpin: synchronizer-id]`|
