@@ -19,14 +19,15 @@ The header is encased in square brackets and is placed directly after the `$` sy
 ]
 ```
 
-To access arguments inside a subroutine body, use the [[arg]] function.
+Use the [[arg]] function to access arguments inside a subroutine body.
 
 All arguments are, by default, interpreted. To specify that a particular argument should not be interpreted, and instead passed as raw code, prefix its name with the `@` symbol. When a non-interpreted argument is accessed, it will be interpreted and the output will be returned.
-```
-[$[name:sometext;@somecode]:
-    ...
-]
-```
+
+    [$[name:sometext;@somecode]:
+        ...
+    ]
+
+---
 
 If the subroutine body is to be generated from a metapattern, insert a question mark `?` after the `$` symbol at the beginning of the subroutine definition.
 ```
