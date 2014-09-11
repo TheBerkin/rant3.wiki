@@ -1,4 +1,4 @@
-The `desync` tag is used to dequeue the active synchronizer. Using this tag will not affect synchronizer state.
+The `desync` function dequeues the active synchronizer. Using this function will not affect synchronizer state.
 
 ##Syntax
 ```
