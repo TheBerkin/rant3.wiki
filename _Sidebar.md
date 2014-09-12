@@ -4,6 +4,8 @@
     * [[IVocabulary interface]]
     * [[Query class]]
 * [[Handling output]]
+    * [[Output class]]
+    * [[Channel class]]
 * [[Syntax errors]]
 
 ###Manhood Language
