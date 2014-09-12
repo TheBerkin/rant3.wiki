@@ -9,7 +9,7 @@ The `rep` function specifies how many times the next block should be read. A blo
 * **repetitions**: The number of repetitions.
 
 ##Examples
-The following demonstrates the behavior of a few repeaters with different parameters and varying content.
+**Laughter**
 ```
 mua[rep:20]{ha}!
 ```
@@ -17,6 +17,7 @@ mua[rep:20]{ha}!
 muahahahahahahahahahahahahahahahahahahahaha!
 ```
 ***
+**Grouped hex digits**
 ```
 [rep:16]{\x[notlast:[nth:4;0;\s]]}
 ```
@@ -24,6 +25,7 @@ muahahahahahahahahahahahahahahahahahahahaha!
 7251 f28d e7aa 361f
 ```
 ***
+**Bars of random length**
 ```
 [rep:16]
 {
