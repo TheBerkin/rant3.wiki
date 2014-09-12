@@ -6,7 +6,7 @@
 * [[Handling output]]
     * [[Output class]]
     * [[Channel class]]
-* [[Syntax errors]]
+* [[Error handling]]
 
 ###Manhood Language
 * [[Blocks]]
