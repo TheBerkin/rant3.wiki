@@ -1,4 +1,4 @@
-The `rep` function specifies how many times the next block should be read. A block affected by a `rep` tag is called a **repeater**.
+The `rep` function specifies how many times the next block should be read. A block affected by `rep` is called a **repeater**.
 
 ##Syntax
 ```
