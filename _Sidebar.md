@@ -7,6 +7,7 @@
     * [[Output class]]
     * [[Channel class]]
 * [[Error handling]]
+    * [[ManhoodException class]]
 
 ###Manhood Language
 * [[Blocks]]
