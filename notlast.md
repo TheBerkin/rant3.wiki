@@ -1,10 +1,11 @@
-The `notlast` tag is used within repeaters to evaluate a pattern only if the current iteration is *not* the last one.
+The `notlast` function evaluates a pattern only if the current repeater iteration is *not* the last one.
 
 ##Syntax
 ```
-[notlast <pattern>]
+[notlast: @pattern]
 ```
-* `pattern` *(Constant)*: The pattern to evaluate if the current iteration is not the last.
+###Parameters
+* **pattern**: The pattern to evaluate if the current iteration is not the last.
 
 ##See also
 * [[last]]
