@@ -1,44 +1,41 @@
-The `unpin` tag is used to unpin a block synchronizer and allow it to automatically iterate again.
+The `unpin` function unpins the specified synchronizer and allows it to automatically iterate again.
 
 ##Syntax
 ```
-[unpin <id>]
+[unpin: synchronizer-id]
 ```
-* `id` *(Interpreted)*: The ID of the synchronizer to unpin.
+* **synchronizer-id**: The ID of the synchronizer to unpin.
 
 ##Usage
 This example demonstrates the difference in behavior after a pinned block is unpinned.
 
-**Code**
 ```
-[sub letters/{A|B|C|D|E|F|G|H}]
+[$[letters]:{A|B|C|D|E|F|G|H}]
 
-Pinned:\n
-[pin example]
-[rep 8][sep \n]
+Pinned:\N
+[pin:example]
+[rep:8][sep:\N]
 {
-    [rep 3][sep \s]
+    [rep:3][sep:\s]
     {
-        [sync example/ordered][$letters]
+        [sync:example;ordered][$letters]
     }
-    [step example]
+    [step:example]
 }
 
-[reset example]
-\n\n
+[reset:example]
 
-Unpinned:\n
-[unpin example]
-[rep 8][sep \n]
+\2,N
+Unpinned:\N
+[unpin:example]
+[rep:8][sep:\N]
 {
-    [rep 3][sep \s]
+    [rep:3][sep:\s]
     {
-        [sync example/ordered][$letters]
+        [sync:example;ordered][$letters]
     }
 }
 ```
-
-**Output**
 ```
 Pinned:
 A A A
