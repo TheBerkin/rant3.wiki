@@ -2,7 +2,7 @@ The `last` function evaluates a pattern only if the current repeater iteration i
 
 ##Syntax
 ```
-[last: pattern]
+[last: @pattern]
 ```
 ###Parameters
 * **pattern**: The pattern to evaluate if the current iteration is the last.
