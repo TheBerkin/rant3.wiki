@@ -4,6 +4,7 @@ The `middle` function evaluates a pattern only if the current repeater iteration
 ```
 [middle: @pattern]
 ```
+###Parameters
 * **pattern**: The pattern to evaluate if the current iteration is "in the middle".
 
 ##See also
