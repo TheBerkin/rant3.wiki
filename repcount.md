@@ -1,4 +1,4 @@
-The `repcount` tag outputs the total number of iterations of the current repeater.
+The `repcount` function prints the total number of iterations of the current repeater.
 
 ##Syntax
 ```
@@ -10,9 +10,8 @@ The `repcount` tag outputs the total number of iterations of the current repeate
 This example shows how `repcount` can be useful for showing total progress throughout a repeater's life.
 ######Code
 ```
-[rep 10][sep \n]{Iteration [repnum] of [repcount]...}
+[rep:10][sep:\N]{Iteration [repnum] of [repcount]...}
 ```
-######Output
 ```
 Iteration 1 of 10...
 Iteration 2 of 10...
@@ -25,9 +24,6 @@ Iteration 8 of 10...
 Iteration 9 of 10...
 Iteration 10 of 10...
 ```
-
-##Notes
-You may use the [`up`](up) tag to change the repeater that `repcount` refers to.
 
 ##See also
 * [[rep]]
