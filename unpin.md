@@ -11,7 +11,7 @@ The `unpin` function unpins the specified synchronizer and allows it to automati
 This example demonstrates the difference in behavior after a pinned block is unpinned.
 
 ```
-[$[letters]:{A|B|C|D|E|F|G|H}]
+[$[letters] : {A|B|C|D|E|F|G|H}]
 
 Pinned:\N
 [pin:example]
