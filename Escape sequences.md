@@ -8,6 +8,7 @@ Any reserved character, such as braces, can be escaped in order to be printed to
 ##List of escape sequences
 |Code|Character|
 |----------|----------|
+|`\N`|Environment-specific newline|
 |`\n`|Line feed|
 |`\r`|Carriage return|
 |`\0`|Null terminator|
