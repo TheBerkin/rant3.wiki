@@ -33,6 +33,7 @@ This article lists all available functions in the Manhood language.
 |[[repcount]]|`[repcount]`|
 |[[repindex]]|`[repindex]`|
 |[[repnum]]|`[repnum]`|
+|[[reset]]|`[reset: synchronizer-id]`|
 |[[sep]]|`[sep: @separator]`|
 |[[step]]|`[step: synchronizer-id]`|
 |[[sync]]|`[sync: synchronizer-id; syncronizer-type]`|
