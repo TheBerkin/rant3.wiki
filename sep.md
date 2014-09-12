@@ -11,7 +11,7 @@ The `sep` function specifies a separator pattern to evaluate between block repet
 ##Examples
 **Comma separation**
 ```
-[rep 10][sep ,\s]
+[rep:10][sep:,\s]
 {
     Example Text
 }
@@ -22,11 +22,11 @@ Example Text, Example Text, Example Text, Example Text, Example Text, Example Te
 ***
 **Number matrix**
 ```
-[rep 16][sep \n]
+[rep:16][sep:\N]
 {
-    [rep 16][sep \s]
+    [rep:16][sep:\s]
     {
-        [num 0/9]
+        [num:0;9]
     }
 }
 ```
