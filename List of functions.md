@@ -1,7 +1,7 @@
 This article lists all available functions in the Manhood language.
 
 #Functions
-*(An `@` in front of a parameter name indicates that the argument is not interpreted.)*
+*(An `@` in front of a parameter name indicates that the argument is not interpreted, but passed to the function as raw code.)*
 
 |Name|Syntax|
 |:--:|-----------|
