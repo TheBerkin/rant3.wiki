@@ -5,13 +5,13 @@ The `Engine` class provides two constructors for loading dictionary (*.dic) file
 ```cs
 public Engine(string vocabularyPath)
 ```
-* **vocabularyPath**: The path to the dictionary files to load.
+* `vocabularyPath`: The path to the dictionary files to load.
 
 ```cs
 public Engine(string vocabularyPath, NsfwFilter filter)
 ```
-* **vocabularyPath**: The path to the dictionary files to load.
-* **filter**: The filtering option to apply when loading the files.
+* `vocabularyPath`: The path to the dictionary files to load.
+* `filter`: The filtering option to apply when loading the files.
     * `NsfwFilter.Allow`: Load all entries.
     * `NsfwFilter.Disallow`: Do not load entries marked as NSFW.
 
