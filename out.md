@@ -99,3 +99,6 @@ Carrots. Peas.
 
 ##Restrictions
 Using the `out` tag inside an function argument has no effect, as they only use the `main` channel for their values.
+
+##See also
+* [[close]]
