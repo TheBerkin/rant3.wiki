@@ -1,59 +1,21 @@
-The `num` tag generates a random number within a specified range and inserts it into the output.
+The `num` function generates a random number within a specified range and inserts it into the output according to the current formatting mode.
 
 ##Syntax
 ```
-[num <min>/<max>]
+[num: min; max]
 ```
-* `min` *(Interpreted)*: The minimum value of the number.
-* `max` *(Interpreted)*: The maximum value of the number.
+###Parameters
+* **min**: The minimum value of the number.
+* **max**: The maximum value of the number.
 
 ##Usage
-The following code uses the `num` tag to generate a series of numbers between 1 and 100:
-
-**Code**
+The following code uses the `num` function to generate a series of numbers between 1 and 100:
 ```
-[rep 36][sep \n]
+[rep:36][sep:,\s]
 {
-    [num 1/100]
+    [num:1;100]
 }
 ```
-
-**Output**
 ```
-36
-63
-38
-81
-38
-16
-13
-58
-81
-18
-48
-73
-55
-64
-53
-60
-50
-55
-2
-47
-43
-16
-52
-85
-64
-79
-70
-94
-39
-3
-34
-62
-85
-62
-94
-61
+30, 79, 46, 26, 94, 84, 63, 20, 29, 74, 97, 19, 70, 39, 90, 47, 18, 59, 87, 72, 86, 57, 43, 15, 98, 82, 97, 27, 40, 64, 53, 89, 57, 8, 12, 23
 ```
