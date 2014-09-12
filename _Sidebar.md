@@ -6,7 +6,7 @@
 * [[Handling output]]
 * [[Syntax errors]]
 
-###Language
+###Manhood Language
 * [[Blocks]]
 * [[Tags]]
     * [[Functions]]
