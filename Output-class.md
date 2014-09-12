@@ -1,4 +1,3 @@
-#Output class
 Represents a collection of output channel values returned from Manhood.
 
 ##Syntax
