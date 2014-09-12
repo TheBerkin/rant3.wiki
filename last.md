@@ -1,20 +1,18 @@
-The `last` tag is used within repeaters to evaluate an expression only if the current iteration is the last one.
+The `last` function evaluates a pattern only if the current repeater iteration is the last one.
 
 ##Syntax
 ```
-[last <pattern>]
+[last: pattern]
 ```
-* `pattern` *(Constant)*: The expression to evaluate if the current iteration is the last.
+###Parameters
+* **pattern**: The pattern to evaluate if the current iteration is the last.
 
 ##Usage
-The following example shows how the `last` tag can be used to insert an "and" before the last item in a list.
+The following example shows how the `last` function can be used to insert an "and" before the last item in a list.
 
-**Code**
 ```
-[rep each][sync _/ordered][sep ,\s][before [last and\s]]{Moony|Wormtail|Padfoot|Prongs}
+[rep:each][sync:list;ordered][sep:,\s][before:[last:and\s]]{Moony|Wormtail|Padfoot|Prongs}
 ```
-
-**Output**
 ```
 Moony, Wormtail, Padfoot, and Prongs
 ```
