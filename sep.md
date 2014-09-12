@@ -1,29 +1,26 @@
-The `sep` tag is a block attribute tag that specifies a separator string to insert between block repetitions. It is intended to be used in conjunction with the [[rep]] tag.
+The `sep` function specifies a separator pattern to evaluate between block repetitions. It is intended to be used in combination with the [[rep]] tag.
 
 ##Syntax
 ```
-[sep <separator>]
-[s <separator>]
+[sep: @separator]
+[s: @separator]
 ```
-* `separator` *(Constant)*: The separator string to insert between repetitions.
+###Parameters
+* **separator**: The separator pattern to evaluate between repetitions.
 
-##Usage
-The following examples demonstrate usage of the `sep` tag with repeating blocks:
-
-**Code**
+##Examples
+**Comma separation**
 ```
 [rep 10][sep ,\s]
 {
     Example Text
 }
 ```
-
-**Output**
 ```
 Example Text, Example Text, Example Text, Example Text, Example Text, Example Text, Example Text, Example Text, Example Text, Example Text
 ```
-
-**Code**
+***
+**Number matrix**
 ```
 [rep 16][sep \n]
 {
@@ -33,8 +30,6 @@ Example Text, Example Text, Example Text, Example Text, Example Text, Example Te
     }
 }
 ```
-
-**Output**
 ```
 7 9 9 1 6 3 3 2 3 3 8 1 3 0 3 2
 2 3 2 5 7 4 2 5 2 7 3 1 4 7 9 3
