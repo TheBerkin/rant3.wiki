@@ -9,6 +9,8 @@ This article lists all available functions in the Manhood language.
 |[[alt]]|`[alt: @input; @alternate]`|
 |[[arg]]|`[arg: arg-name]`|
 |[[before]]|`[before: @pattern]`|
+|[[caps]]|`[caps: mode]`|
+|[[capsinfer]]|`[capsinfer: infer-text]`|
 |[[chance]]|`[chance: percent]`|
 |[[close]]|`[close: channel-name]`|
 |[[desync]]|`[desync]`|
