@@ -1,10 +1,7 @@
-The `reset` tag is used to reset the generation on a block synchronizer's internal random number generator. This essentially reverts it back to its original state when it was first created.
+The `reset` function resets the specified synchronizer's iteration to zero.
 
 ##Syntax
 ```
-[reset <id>]
+[reset: synchronizer-id]
 ```
-* `id` *(Interpreted)*: The ID of the synchronizer to reset.
-
-##See also
-* [[reseed]]
+* **synchronizer-id**: The ID of the synchronizer to reset.
