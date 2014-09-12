@@ -4,6 +4,7 @@ The `notfirst` function evaluates a pattern only if the current repeater iterati
 ```
 [notfirst: @pattern]
 ```
+###Parameters
 * **pattern**: The pattern to evaluate if the current iteration is not the first.
 
 ##See also
