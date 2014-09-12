@@ -1,28 +1,26 @@
-The `pin` tag is used to suspend iteration logic on a block synchronizer to allow for manual iteration. This allows the current index of the synchronizer to be used multiple times. The synchronizer does not need to be defined before it can be pinned.
+The `pin` function suspends iteration logic on a synchronizer to allow for manual iteration. This allows the current index of the synchronizer to be used multiple times. The synchronizer does not need to be defined before it can be pinned.
 
 ##Syntax
 ```
-[pin <id>]
+[pin: synchronizer-id]
 ```
-* `id` *(Interpreted)*: The ID of the synchronizer to pin.
+###Parameters
+* **synchronizer-id**: The ID of the synchronizer to pin.
 
 ##Usage
-The following example demonstrates the behavior arising from pinning a cyclic deck synchronizer. Iteration is performed using the `step` tag.
+The following example demonstrates the behavior arising from pinning a cyclic deck (cdeck) synchronizer. Iteration is performed using `step`.
 
-**Code**
 ```
-[pin example]
-[rep 8][sep \n]
+[pin:example]
+[rep:8][sep:\N]
 {
-    [rep 3][sep \s]
+    [rep:3][sep:\s]
     {
-        [sync example/ordered]{A|B|C|D|E|F|G|H}
+        [sync:example;ordered]{A|B|C|D|E|F|G|H}
     }
-    [step example]
+    [step:example]
 }
 ```
-
-**Output**
 ```
 A A A
 B B B
