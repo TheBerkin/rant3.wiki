@@ -30,25 +30,6 @@ main: "Hello"
 secret: "World!"
 ```
 
-#Output class
-Represents a collection of output channel values returned from Manhood.
-
-##Syntax
-```cs
-public sealed class Output : IEnumerable<Channel>
-```
-
-##Properties
-|Name|Description|
-|----|-----------|
-|MainValue|The output string of the "main" channel.|
-
-##Methods
-|Name|Description|
-|----|-----------|
-|GetEnumerator|Returns an enumerator that iterates through the channels in the collection.|
-|ToString|Returns the output string of the "main" channel.|
-
 #Channel class
 Stores output from a pattern channel.
 
