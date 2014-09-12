@@ -12,7 +12,7 @@ The following code shows an example scenario in which a block is only allowed to
 
 **Code**
 ```
-[pin example]
+[pin:example]
 [rep:48][sep:[chance:10]{[step:example]\s}]
 {
 	[sync:example;ordered]{A|B|C|D|E|F|G|H}	
