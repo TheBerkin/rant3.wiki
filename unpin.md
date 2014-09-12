@@ -4,6 +4,7 @@ The `unpin` function unpins the specified synchronizer and allows it to automati
 ```
 [unpin: synchronizer-id]
 ```
+###Parameters
 * **synchronizer-id**: The ID of the synchronizer to unpin.
 
 ##Usage
