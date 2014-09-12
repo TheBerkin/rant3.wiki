@@ -1,10 +1,10 @@
-The `notfirst` tag is used within repeaters to evaluate a pattern only if the current iteration is *not* the first one.
+The `notfirst` function evaluates a pattern only if the current repeater iteration is *not* the first one.
 
 ##Syntax
 ```
-[notfirst <pattern>]
+[notfirst: @pattern]
 ```
-* `pattern` *(Constant)*: The pattern to evaluate if the current iteration is not the first.
+* **pattern**: The pattern to evaluate if the current iteration is not the first.
 
 ##See also
 * [[first]]
