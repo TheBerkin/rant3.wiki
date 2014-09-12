@@ -4,6 +4,7 @@ The `out` function opens a new channel with the specified visibility and pushes 
 ```
 [out: channel-name; channel-visibility]
 ```
+###Parameters
 * **channel-name**: The name of the channel.
 * **channel-visibility**: The visibility of the channel on the stack.
     * `public`: Prints to itself and `main`.
