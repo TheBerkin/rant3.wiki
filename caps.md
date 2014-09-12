@@ -1,26 +1,29 @@
-The `caps` tag defines capitalization behavior for any output occurring after it.
+The `caps` function sets the current capitalization mode for all active output channels.
 
 ##Syntax
 ```
-[caps <format>]
+[caps: mode]
 ```
-* `format` *(Interpreted)*: The capitalization format to use.
+###Parameters
+* **mode**: The capitalization mode to use.
     * `none`: No capitalization.
     * `lower`: Convert output to lowercase.
     * `upper`: Convert output to uppercase.
-    * `proper`: Capitalize the first letter of every word.
+    * `word`: Capitalize the first letter of every word.
     * `first`: Capitalize the next letter.
 
 ##Usage
 The following example demonstrates the behavior of each capitalization format listed above.
 ```
-None: Hello, world!\n
-Lower: [caps lower]Hello, World!\n[caps none]
-Upper: [caps upper]Hello, world!\n[caps none]
-Proper: [caps proper]hello, world!\n[caps none]
-First: [caps first]hello, world!
+[rep:each][sep:[caps:none]\N][sync:example;ordered]
+{
+    None: Hello, world!|
+    Lower: [caps:lower]Hello, World!|
+    Upper: [caps:upper]Hello, world!|
+    Word: [caps:word]hello, world!|
+    First: [caps:first]hello, world!
+}
 ```
-When run, the output should look like this:
 ```
 None: Hello, world!
 Lower: hello, world!
