@@ -7,6 +7,7 @@ public sealed class ManhoodException : Exception
 
 ##Properties
 Properties of `System.Exception` not modified by `ManhoodException` are excluded from this list.
+
 |Name|Description|Type|
 |----|-----------|----|
 |Line|The line on which the error occurred.|`int`|
