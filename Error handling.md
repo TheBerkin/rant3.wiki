@@ -1,4 +1,4 @@
-If the Manhood engine encounters a syntax error, or other kind of problem with the pattern, it will throw a `ManhoodException`. The `ManhoodException` class contains very helpful information for locating where the error occurred, including the line number, column, and source pattern.
+If the Manhood engine encounters a syntax error, or other kind of problem with the pattern, it will throw a [`ManhoodException`](ManhoodException class). This class contains very helpful information for locating where the error occurred, including the line number, column, and source pattern.
 
 #Handling errors
 The easiest way to handle Manhood errors is to wrap your `Do` and `DoFile` calls in a try/catch block.
