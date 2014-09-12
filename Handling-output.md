@@ -29,24 +29,3 @@ Output:
 main: "Hello"
 secret: "World!"
 ```
-
-#Channel class
-Stores output from a pattern channel.
-
-##Syntax
-```cs
-public sealed class Channel
-```
-
-##Properties
-|Name|Description|
-|----|-----------|
-|Name|The name of the channel.|
-|Visibility|The visibility of the channel.|
-|Length|The number of characters in the output.|
-|Value|The output string stored in the channel.|
-
-##Methods
-|Name|Description|
-|----|-----------|
-|ToString|Returns a string that identifies the channel by name and visibility.|
