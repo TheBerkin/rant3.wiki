@@ -16,7 +16,7 @@ Output:
 Example text
 ```
 #Getting all channel outputs
-Because the Output class is enumerable, the [Channel](Channel class) objects it contains can be enumerated with a `foreach` loop.
+Because the Output class is enumerable, the [`Channel`](Channel class) objects it contains can be enumerated with a `foreach` loop.
 ```cs
 var engine = new Manhood.Engine();
 foreach(var channel in engine.Do("Hello[out:secret;private]World!"))
