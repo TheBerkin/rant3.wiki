@@ -1,6 +1,7 @@
 ###API
 * [[Getting Started]]
 * [[Vocabulary]]
+    * [[Vocabulary class]]
     * [[IVocabulary interface]]
     * [[Query class]]
 * [[Handling output]]
