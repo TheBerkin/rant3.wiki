@@ -1,4 +1,4 @@
-Represents a collection of output channel values returned from Manhood.
+Represents a collection of output channel values returned from Processus.
 
 ##Syntax
 ```cs
