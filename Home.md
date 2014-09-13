@@ -1,10 +1,10 @@
-**Manhood** is a templating language designed for adding rich variations to text.
+**Processus** is a language designed for adding rich variations to text.
 
 ##Overview
-A program written in Manhood is henceforth known as a 'pattern'. Patterns are composed of five main components:
+A program written in Processus is henceforth known as a 'pattern'. Patterns are composed of five main components:
 
 ###Plaintext
-Any regular text inserted outside of reserved Manhood tokens are printed exactly as they are written. This is a valid Manhood pattern:
+Any regular text inserted outside of reserved tokens are printed exactly as they are written. This is a valid Manhood pattern:
 ```
 Hello, world!
 ```
@@ -74,9 +74,9 @@ Queries can include filtering parameters to make searching more specific. They c
 ```
 
 ###[[Arithmetic]]
-Manhood supports basic arithmetic functionality, which can be used to provide extra dynamics to tag arguments and the output itself. Arithmetic operations are enclosed in parentheses `( ... )`. They may include inlined tags and blocks, which are interpreted before evaluation.
+Processus supports basic arithmetic functionality, which can be used to provide extra dynamics to tag arguments and the output itself. Arithmetic operations are enclosed in parentheses `( ... )`. They may include inlined tags and blocks, which are interpreted before evaluation.
 
-Manhood arithmetic is separated into two types:
+Arithmetic is separated into two types:
 
 * **Statements**: Useful for defining variables. These don't write to the output, and they can contain multiple expressions, separated by semicolons `;`. Statements are denoted by an `@` symbol at the beginning of the expression. Example: `(@a = 42)`
 * **Expressions**: When these are evaluated, the results are inserted into the output. For example, `(2 + 2)` will print `4`.
