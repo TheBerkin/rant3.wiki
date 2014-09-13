@@ -1,5 +1,7 @@
 The `capsinfer` function analyzes an input string and sets the current capitalization mode to match how it is capitalized.
 
+`capsinfer` supports all capitalization modes that the [`caps`](caps) function supports, excluding `lower`.
+
 ##Syntax
 ```
 [capsinfer: infer-text]
