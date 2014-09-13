@@ -9,7 +9,9 @@ The `capsinfer` function analyzes an input string and sets the current capitaliz
 
 ##Example
 ```
-[$[lorem_ipsum] : lorem ipsum dolor sit amet, consectetur adipisicing elit...\N]
+[$[lorem_ipsum] : 
+    lorem ipsum dolor sit amet, consectetur adipisicing elit...\N
+]
 
 [capsinfer:some random text]
 [$lorem_ipsum]
