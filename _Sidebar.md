@@ -8,9 +8,9 @@
     * [[Output class]]
     * [[Channel class]]
 * [[Error handling]]
-    * [[ManhoodException class]]
+    * [[ProcessusException class]]
 
-###Manhood Reference
+###Language Reference
 * [[Blocks]]
 * [[Tags]]
     * [[Functions]]
