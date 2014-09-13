@@ -1,4 +1,4 @@
-Blocks are an essential feature of Manhood used for branching, synchronization, exclusion, self-modifying code, and much more. On the surface, they are simply a block of code surrounded in braces `{ ... }`. They can include any number of options, separated by vertical bars `|`.
+Blocks are an essential feature of Manhood used for branching, synchronization, exclusion, self-modifying code, and much more. On the surface, they are simply a block of code surrounded in braces `{ ... }`. They can include any number of options, separated by pipes `|`.
 
 ##Usage
 Text placed within a block will come out exactly the same as text outside of a block, assuming no tags affect it.
