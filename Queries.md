@@ -1,4 +1,4 @@
-Queries are a feature of Manhood that allow the incorporation of dictionaries into patterns. A query is used to search a specific dictionary with specified search criteria, then pick a random entry from the results and insert it into the output. Queries are defined within a set of triangular brackets `< ... >`.
+Queries allow the incorporation of dictionaries into patterns. A query is used to search a specific dictionary with specified search criteria, then pick a random entry from the results and insert it into the output. Queries are defined within a set of triangular brackets `< ... >`.
 
 ##Syntax
 ```
