@@ -1,16 +1,10 @@
 Comments allow you to annotate Manhood patterns with notes, remarks, or other helpful information that is not part of the code itself.
 
-Comments are enclosed in double apostrophes ` `` ... `` `.
+##Syntax
 
-##Examples
+Comments begin with a `#` symbol and span the remainder of the current line. They will consume any trailing whitespace.
+
 ```
-``This is a comment.``
-
-This is a line``with an embedded comment``.
-
-``
-This is a
-comment
-with several lines.
-``
+# Comment text here
+{code...} # Comment text here
 ```
