@@ -10,7 +10,7 @@
 * [[Error handling]]
     * [[ManhoodException class]]
 
-###Manhood Language
+###Manhood Reference
 * [[Blocks]]
 * [[Tags]]
     * [[Functions]]
@@ -24,3 +24,6 @@
 * [[Escape sequences]]
 * [[Constants]]
 * [[Comments]]
+
+###Dictionaries
+* [[Dictionary format]]
