@@ -15,6 +15,7 @@ This article lists all available functions in the Processus language.
 |[[close]]|`[close: channel-name]`|
 |[[desync]]|`[desync]`|
 |[[even]]|`[even: @pattern]`|
+|[[extern]]|`[extern: hook-name]`|
 |[[first]]|`[first: @pattern]`|
 |[[group]]|`[group: regex-group]`|
 |[[last]]|`[last: @pattern]`|
