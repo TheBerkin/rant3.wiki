@@ -1,6 +1,11 @@
 The `capsinfer` function analyzes an input string and sets the current capitalization mode to match how it is capitalized.
 
-`capsinfer` supports all capitalization modes that the [`caps`](caps) function supports, excluding `lower`.
+This function supports all capitalization modes that the [`caps`](caps) function supports, excluding `lower`. The analyzer follows these criteria, in descending order, to select the appropriate format:
+
+* If all alphabetical characters in the input string are uppercase, choose `upper`.
+* If the first character of every word in the input string is uppercase, choose `word`.
+* If the first letter is uppercase, choose `first`.
+* If none of the above, choose `none`.
 
 ##Syntax
 ```
