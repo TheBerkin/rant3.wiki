@@ -3,7 +3,7 @@ The `Engine.Do` and `Engine.DoFile` methods both return an [`Output`](Output cla
 #Getting the main output
 The easiest way to get the value of the `main` channel is to read the `MainValue` property of the `Output` instance returned from the engine.
 ```cs
-var engine = new Manhood.Engine();
+var engine = new Engine();
 Output output = engine.Do("Example text");
 Console.WriteLine(output.MainValue);
 ```
@@ -18,7 +18,7 @@ Example text
 #Getting all channel outputs
 Because the Output class is enumerable, the [`Channel`](Channel class) objects it contains can be enumerated with a `foreach` loop.
 ```cs
-var engine = new Manhood.Engine();
+var engine = new Engine();
 foreach(var channel in engine.Do("Hello[out:secret;private]World!"))
 {
     Console.WriteLine("{0}: \"{1}\"", channel.Name, channel.Value);
