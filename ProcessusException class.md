@@ -2,7 +2,7 @@ Represents a runtime error raised by the Processus engine.
 
 ##Syntax
 ```cs
-public sealed class Processus Exception : Exception
+public sealed class ProcessusException : Exception
 ```
 
 ##Properties
