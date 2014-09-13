@@ -6,7 +6,7 @@ The `caps` function sets the current capitalization mode for all active output c
 ```
 ###Parameters
 * **mode**: The capitalization mode to use.
-    * `none`: No capitalization.
+    * `none`: Don't modify the output.
     * `lower`: Convert output to lowercase.
     * `upper`: Convert output to uppercase.
     * `word`: Capitalize the first letter of every word.
