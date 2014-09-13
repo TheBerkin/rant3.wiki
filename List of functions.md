@@ -1,4 +1,4 @@
-This article lists all available functions in the Manhood language.
+This article lists all available functions in the Processus language.
 
 #Functions
 *(An `@` in front of a parameter name indicates that the argument is not interpreted, but passed to the function as raw code.)*
