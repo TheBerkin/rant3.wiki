@@ -1,4 +1,4 @@
-Represents a collection of named, queryable dictionaries. This is the default vocabulary type used by Manhood.
+Represents a collection of named, queryable dictionaries. This is the default vocabulary type used by Processus.
 
 ##Syntax
 ```cs
