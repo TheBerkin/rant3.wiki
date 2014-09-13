@@ -1,12 +1,12 @@
-Represents a runtime error raised by the Manhood engine.
+Represents a runtime error raised by the Processus engine.
 
 ##Syntax
 ```cs
-public sealed class ManhoodException : Exception
+public sealed class Processus Exception : Exception
 ```
 
 ##Properties
-Properties of `System.Exception` not modified by `ManhoodException` are excluded from this list.
+Properties of `System.Exception` not modified by `ProcessusException` are excluded from this list.
 
 |Name|Description|Type|
 |----|-----------|----|
