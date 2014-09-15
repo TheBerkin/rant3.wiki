@@ -35,7 +35,9 @@ This article lists all available functions in the Rant language.
 |[[repindex]]|`[repindex]`|
 |[[repnum]]|`[repnum]`|
 |[[reset]]|`[reset: synchronizer-id]`|
+|[[send]]|`[send: target-name; content]`|
 |[[sep]]|`[sep: @separator]`|
 |[[step]]|`[step: synchronizer-id]`|
 |[[sync]]|`[sync: synchronizer-id; syncronizer-type]`|
+|[[take]]|`[take: target-name]`|
 |[[unpin]]|`[unpin: synchronizer-id]`|
