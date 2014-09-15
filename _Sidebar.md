@@ -25,5 +25,6 @@
 * [[Constants]]
 * [[Comments]]
 
-###Dictionaries
+###Resources
 * [[Dictionary format]]
+* [[Processus Console]]
