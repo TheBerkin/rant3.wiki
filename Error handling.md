@@ -1,14 +1,14 @@
-If the Manhood engine encounters a syntax error, or other kind of problem with the pattern, it will throw a [`ManhoodException`](ManhoodException class). This class contains very helpful information for locating where the error occurred, including the line number, column, and source pattern.
+If the Rant engine encounters a syntax error, or other kind of problem with the pattern, it will throw a [`RantException`](RantException class). This class contains very helpful information for locating where the error occurred, including the line number, column, and source pattern.
 
 #Handling errors
-The easiest way to handle Manhood errors is to wrap your `Do` and `DoFile` calls in a try/catch block.
+The easiest way to handle Rant errors is to wrap your `Do` and `DoFile` calls in a try/catch block.
 ```cs
-var engine = new Manhood.Engine();
+var engine = new Rant.Engine();
 try
 {
     Console.WriteLine(engine.Do("[invalid_tag]"));
 }
-catch(ManhoodException ex)
+catch(RantException ex)
 {
     Console.WriteLine(ex.Message);
 }

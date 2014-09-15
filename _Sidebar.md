@@ -8,7 +8,7 @@
     * [[Output class]]
     * [[Channel class]]
 * [[Error handling]]
-    * [[ProcessusException class]]
+    * [[RantException class]]
 
 ###Language Reference
 * [[Blocks]]
@@ -27,4 +27,4 @@
 
 ###Resources
 * [[Dictionary format]]
-* [[Processus Console]]
+* [[Rant Console]]

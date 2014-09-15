@@ -12,7 +12,7 @@ The `out` function opens a new channel with the specified visibility and pushes 
     * `internal`: Prints only to itself and any "internal" channels opened directly before it.
 
 ##Usage
-By default, Manhood's internal channel stack contains a public channel named `main` at the base, which cannot be modified or removed. All output not explicitly assigned to a channel will be printed to `main` by default.
+By default, Rant's internal channel stack contains a public channel named `main` at the base, which cannot be modified or removed. All output not explicitly assigned to a channel will be printed to `main` by default.
 
 Consider the following example:
 ```

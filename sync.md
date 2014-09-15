@@ -1,4 +1,4 @@
-The `sync` function configures and queues a synchronizer for the next block. Block synchronization is an important and highly versatile feature of Manhood that allows different parts of a pattern to communicate in complex ways.
+The `sync` function configures and queues a synchronizer for the next block. Block synchronization is an important and highly versatile feature of Rant that allows different parts of a pattern to communicate in complex ways.
 
 ##Syntax
 ```

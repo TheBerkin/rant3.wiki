@@ -1,4 +1,4 @@
-Escape sequences are a feature of Processus that allow the user to insert reserved, random, or special characters into the output with ease. Escape sequences start with a backslash `\`.
+Escape sequences are a feature of Rant that allow the user to insert reserved, random, or special characters into the output with ease. Escape sequences start with a backslash `\`.
 
 Any reserved character, such as braces, can be escaped in order to be printed to the output. Example:
 ```

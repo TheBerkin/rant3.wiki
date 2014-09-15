@@ -7,7 +7,7 @@ private static void Main(string[] args)
     {
         try
         {
-            Console.Write("processus> ");
+            Console.Write("Rant> ");
             Console.WriteLine(engine.Do(Console.ReadLine()));
         }
         catch (Exception e)

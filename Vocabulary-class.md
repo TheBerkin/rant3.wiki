@@ -1,4 +1,4 @@
-Represents a collection of named, queryable dictionaries. This is the default vocabulary type used by Processus.
+Represents a collection of named, queryable dictionaries. This is the default vocabulary type used by Rant.
 
 ##Syntax
 ```cs

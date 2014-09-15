@@ -1,4 +1,4 @@
-Represents a collection of output channel values returned from Processus.
+Represents a collection of output channel values returned from Rant.
 
 ##Syntax
 ```cs

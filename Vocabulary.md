@@ -1,4 +1,4 @@
-In order to insert random words into patterns, Processus requires a **vocabulary**, or collection of dictionaries. The API provides two methods of adding vocabulary to an `Engine` instance: using the built-in [`Vocabulary`](Vocabulary class) type, or implementing a custom vocabulary using the [`IVocabulary`](IVocabulary interface) interface.
+In order to insert random words into patterns, Rant requires a **vocabulary**, or collection of dictionaries. The API provides two methods of adding vocabulary to an `Engine` instance: using the built-in [`Vocabulary`](Vocabulary class) type, or implementing a custom vocabulary using the [`IVocabulary`](IVocabulary interface) interface.
 
 #Loading vocabulary from a directory
 The `Engine` class provides two constructors for loading dictionary (*.dic) files from a directory.

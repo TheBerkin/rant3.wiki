@@ -1,4 +1,4 @@
-Comments allow you to annotate Processus patterns with notes, remarks, or other helpful information that is not part of the code itself.
+Comments allow you to annotate Rant patterns with notes, remarks, or other helpful information that is not part of the code itself.
 
 ##Syntax
 

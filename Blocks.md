@@ -1,4 +1,4 @@
-Blocks are an essential feature of Processus used for branching, synchronization, exclusion, self-modifying code, and much more. On the surface, they are simply a block of code surrounded in braces `{ ... }`. They can include any number of options, separated by pipes `|`.
+Blocks are an essential feature of Rant used for branching, synchronization, exclusion, self-modifying code, and much more. On the surface, they are simply a block of code surrounded in braces `{ ... }`. They can include any number of options, separated by pipes `|`.
 
 ##Usage
 Text placed within a block will come out exactly the same as text outside of a block, assuming no tags affect it.
@@ -17,7 +17,7 @@ With block: Hello, world!
 
 ###Multiple options
 
-When more options are added to a block, Processus will randomly choose one to add to the output.
+When more options are added to a block, Rant will randomly choose one to add to the output.
 
 **Code**
 ```

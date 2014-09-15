@@ -1,10 +1,10 @@
-**Processus** is a language designed for adding rich variations to text.
+**Rant** is a language designed for adding rich variations to text.
 
 ##Overview
-A program written in Processus is henceforth known as a 'pattern'. Patterns are composed of five main components:
+A program written in Rant is henceforth known as a 'pattern'. Patterns are composed of five main components:
 
 ###Plaintext
-Any regular text inserted outside of reserved tokens are printed exactly as they are written. This is a valid Manhood pattern:
+Any regular text inserted outside of reserved tokens are printed exactly as they are written. This is a valid Rant pattern:
 ```
 Hello, world!
 ```
@@ -50,7 +50,7 @@ You can also place block options on different lines and indent them. Here's the 
 }
 ```
 ###[Queries](Queries)
-Queries are used to search dictionary files provided to the Manhood API for specific entries. A random entry from the results is chosen and inserted into the output. Queries are defined using triangular brackets (`< >`) with the search parameters inside.
+Queries are used to search dictionary files provided to the Rant API for specific entries. A random entry from the results is chosen and inserted into the output. Queries are defined using triangular brackets (`< >`) with the search parameters inside.
 
 Here's a simple noun query used in a sentence:
 ```
@@ -74,7 +74,7 @@ Queries can include filtering parameters to make searching more specific. They c
 ```
 
 ###[[Arithmetic]]
-Processus supports basic arithmetic functionality, which can be used to provide extra dynamics to tag arguments and the output itself. Arithmetic operations are enclosed in parentheses `( ... )`. They may include inlined tags and blocks, which are interpreted before evaluation.
+Rant supports basic arithmetic functionality, which can be used to provide extra dynamics to tag arguments and the output itself. Arithmetic operations are enclosed in parentheses `( ... )`. They may include inlined tags and blocks, which are interpreted before evaluation.
 
 Arithmetic is separated into two types:
 
