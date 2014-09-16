@@ -12,13 +12,20 @@ This article lists all available functions in the Rant language.
 |[[caps]]|`[caps: mode]`|
 |[[capsinfer]]|`[capsinfer: infer-text]`|
 |[[chance]]|`[chance: percent]`|
+|[[char]]|`[char: ranges]`|
 |[[close]]|`[close: channel-name]`|
+|[[define]]|`[define: flag]`|
 |[[desync]]|`[desync]`|
+|[[dist]]|`[dist: marker-a; marker-b]`|
+|[[else]]|`[else: @pattern]`|
 |[[even]]|`[even: @pattern]`|
 |[[extern]]|`[extern: hook-name]`|
 |[[first]]|`[first: @pattern]`|
 |[[group]]|`[group: regex-group]`|
+|[[ifdef]]|`[ifdef: flag; @pattern]`|
+|[[ifndef]]|`[ifndef: flag; @pattern]`|
 |[[last]]|`[last: @pattern]`|
+|[[len]]|`[len: string]`|
 |[[middle]]|`[middle: @pattern]`|
 |[[notfirst]]|`[notfirst: @pattern]`|
 |[[notlast]]|`[notlast: @pattern]`|
@@ -26,6 +33,7 @@ This article lists all available functions in the Rant language.
 |[[nth]]|`[nth: interval; offset; @pattern]`|
 |[[num]]|`[num: min; max]`|
 |[[numfmt]]|`[numfmt: format-name]`|
+|[[mark]]|`[mark: marker-id]`|
 |[[match]]|`[match]`|
 |[[odd]]|`[odd: @pattern]`|
 |[[out]]|`[out: channel-name; channel-visibility]`|
@@ -40,4 +48,5 @@ This article lists all available functions in the Rant language.
 |[[step]]|`[step: synchronizer-id]`|
 |[[sync]]|`[sync: synchronizer-id; syncronizer-type]`|
 |[[take]]|`[take: target-name]`|
+|[[undef]]|`[undef: flag]`|
 |[[unpin]]|`[unpin: synchronizer-id]`|
