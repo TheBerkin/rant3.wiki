@@ -1,14 +1,13 @@
 The `char` function prints a random character from within a specified set of characters.
 
-##Syntax
+##Syntax A
 ```
 [char: ranges]
 ```
 ###Parameters
 * **ranges**: The character ranges from which to choose the output character.
 
-***
-
+##Syntax B
 ```
 [char: ranges; count]
 ```
