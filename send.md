@@ -1,4 +1,4 @@
-The `send` function populates all printing targets of a specified name, with a provided input.
+The `send` function populates all printing targets of a specified name with the provided input.
 
 ##Syntax
 ```
