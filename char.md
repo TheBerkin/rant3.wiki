@@ -6,7 +6,9 @@ The `char` function prints a random character from within a specified set of cha
 ```
 ###Parameters
 * **ranges**: The character ranges from which to choose the output character.
+
 ***
+
 ```
 [char: ranges; count]
 ```
