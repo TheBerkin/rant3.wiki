@@ -21,6 +21,7 @@ This article lists all available functions in the Rant language.
 |[[even]]|`[even: @pattern]`|
 |[[extern]]|`[extern: hook-name]`|
 |[[first]]|`[first: @pattern]`|
+|[[get]]|`[get: target-name]`|
 |[[group]]|`[group: regex-group]`|
 |[[ifdef]]|`[ifdef: flag; @pattern]`|
 |[[ifndef]]|`[ifndef: flag; @pattern]`|
@@ -47,6 +48,5 @@ This article lists all available functions in the Rant language.
 |[[sep]]|`[sep: @separator]`|
 |[[step]]|`[step: synchronizer-id]`|
 |[[sync]]|`[sync: synchronizer-id; syncronizer-type]`|
-|[[take]]|`[take: target-name]`|
 |[[undef]]|`[undef: flag]`|
 |[[unpin]]|`[unpin: synchronizer-id]`|
