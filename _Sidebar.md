@@ -25,10 +25,12 @@
 * [[Escape sequences]]
 * [[Constants]]
 * [[Comments]]
+
 ####Concepts
 * [[Markers]]
 * [[Printing targets]]
 * [[Channels]]
+
 ###Resources
 * [[Dictionary format]]
 * [[Rant Console]]
