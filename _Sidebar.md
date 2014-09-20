@@ -11,7 +11,7 @@
     * [[RantException class]]
 
 ###Reference
-####Language
+####♦ Language
 * [[Blocks]]
 * [[Tags]]
     * [[Functions]]
@@ -26,7 +26,7 @@
 * [[Constants]]
 * [[Comments]]
 
-####Concepts
+####♦ Objects
 * [[Markers]]
 * [[Printing targets]]
 * [[Channels]]
