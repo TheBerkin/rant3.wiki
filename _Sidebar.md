@@ -10,7 +10,8 @@
 * [[Error handling]]
     * [[RantException class]]
 
-###Language Reference
+###Reference
+####Language
 * [[Blocks]]
 * [[Tags]]
     * [[Functions]]
@@ -24,7 +25,10 @@
 * [[Escape sequences]]
 * [[Constants]]
 * [[Comments]]
-
+####Concepts
+* [[Markers]]
+* [[Printing targets]]
+* [[Channels]]
 ###Resources
 * [[Dictionary format]]
 * [[Rant Console]]
