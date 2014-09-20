@@ -32,6 +32,7 @@
 * [[Printing targets]]
 * [[Channels]]
 * [[Synchronizers]]
+* [[Flags]]
 
 ###Resources
 * [[Dictionary format]]
