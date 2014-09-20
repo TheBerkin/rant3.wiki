@@ -1,4 +1,6 @@
-###API
+###Reference
+
+####♦ API
 * [[Getting Started]]
 * [[Vocabulary]]
     * [[Vocabulary class]]
@@ -10,7 +12,6 @@
 * [[Error handling]]
     * [[RantException class]]
 
-###Reference
 ####♦ Language
 * [[Blocks]]
 * [[Tags]]
