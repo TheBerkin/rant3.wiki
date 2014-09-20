@@ -30,6 +30,7 @@
 * [[Markers]]
 * [[Printing targets]]
 * [[Channels]]
+* [[Synchronizers]]
 
 ###Resources
 * [[Dictionary format]]
