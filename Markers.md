@@ -1,1 +1,1 @@
-eee
+Markers are named labels used to determine the length or position of a string within a channel's output. They can be created using the [`mark`](mark) function.
