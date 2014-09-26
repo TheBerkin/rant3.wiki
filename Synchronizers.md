@@ -1,1 +1,3 @@
 Synchronizers are state objects used to manipulate how blocks select items. They are created using the [`sync`](sync) function. Among their many uses are synchronizing selections between several blocks, causing blocks to select different items each iteration, and forcing items to be selected in the order they are presented.
+
+When `sync` is called, the resulting synchronizer will be applied to the next block encountered in the pattern.
