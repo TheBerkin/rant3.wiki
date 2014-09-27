@@ -6,5 +6,5 @@ RantConsole accepts the following command-line arguments:
 ```
 RantConsole [-file=PATH_TO_FILE] [-nsfw]
 ```
-* **-file=...**: Causes the application to open and execute the file at the specified path.
-* **-nsfw**: Specifies that the engine should include NSFW entries when loading dictionary files.
+* `-file`: Causes the application to open and execute the file at the specified path.
+* `-nsfw`: Specifies that the engine should include NSFW entries when loading dictionary files.
