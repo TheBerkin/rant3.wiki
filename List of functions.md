@@ -43,6 +43,7 @@ This article lists all available functions in the Rant language.
 |[[repcount]]|`[repcount]`|
 |[[repindex]]|`[repindex]`|
 |[[repnum]]|`[repnum]`|
+|[[reseed]]|`[reseed: synchronizer-id; seed]`|
 |[[reset]]|`[reset: synchronizer-id]`|
 |[[send]]|`[send: target-name; content]`|
 |[[sep]]|`[sep: @separator]`|
