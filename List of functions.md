@@ -19,7 +19,7 @@ This article lists all available functions in the Rant language.
 |[[dist]]|`[dist: marker-a; marker-b]`|
 |[[else]]|`[else: @pattern]`|
 |[[even]]|`[even: @pattern]`|
-|[[extern]]|`[extern: hook-name]`|
+|[[extern]]|`[extern: hook-name; ...]`|
 |[[first]]|`[first: @pattern]`|
 |[[get]]|`[get: target-name]`|
 |[[group]]|`[group: regex-group]`|
