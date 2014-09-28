@@ -1,11 +1,12 @@
-The `reseed` tag is used to reassign the seed on a previously created block synchronizer. This is mainly useful in cases where a particular synchronizer ID needs to be used for more than one purpose, or in cases where one pattern must generate several sets of data with different seeds.
+The `reseed` function assigns a new seed to a previously created synchronizer. This is mainly useful in cases where a particular synchronizer needs to be used to produce several different outputs in the same pattern.
 
 ##Syntax
 ```
-[reseed <id>/<seed>]
+[reseed: synchronizer-id; seed]
 ```
-* `id` *(Interpreted)*: The ID of the synchronizer to be reseeded.
-* `seed` *(Interpreted)*: The seed to assign to the synchronizer.
+###Parameters
+* **synchronizer-id**: The synchronizer to assign the seed to.
+* **seed**: A string from which to generate the new seed.
 
 ##See also
 * [[reset]]
