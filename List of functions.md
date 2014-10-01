@@ -14,6 +14,7 @@ This article lists all available functions in the Rant language.
 |[[chance]]|`[chance: percent]`|
 |[[char]]|`[char: ranges]`|
 |[[close]]|`[close: channel-name]`|
+|[[cmp]]|`[cmp: value-a; value-b; @body]`|
 |[[define]]|`[define: flag]`|
 |[[desync]]|`[desync]`|
 |[[dist]]|`[dist: marker-a; marker-b]`|
@@ -25,6 +26,7 @@ This article lists all available functions in the Rant language.
 |[[group]]|`[group: regex-group]`|
 |[[ifdef]]|`[ifdef: flag; @pattern]`|
 |[[ifndef]]|`[ifndef: flag; @pattern]`|
+|[[is]]|`[is: comparison-types]`|
 |[[last]]|`[last: @pattern]`|
 |[[len]]|`[len: string]`|
 |[[middle]]|`[middle: @pattern]`|
