@@ -36,23 +36,23 @@ T
 ```
 ###[Blocks](Blocks)
 
-Blocks are used to identify sections of a pattern and apply specialized behavior to them. They can also be used to introduce branching options. Blocks are defined by surrounding the desired code with braces (`{ }`) and sectioning off branching options with vertical bars (`|`). Here are a couple of examples:
+Blocks apply specialized behavior to a section of a pattern. They can also be used to introduce branching options. Blocks are defined inside curly brackets `{ }` and any branching options are separated by pipes `|`. Here are a couple of examples:
 ```
 {This is a single-option block.}
 ```
-This will output the text: `This is a single-option block.`
+This will print `This is a single-option block.`
 
 Now look at this example with three options:
 ```
 {Option A|Option B|Option C}
 ```
-If you run this several times, you'll see these outputs, randomly selected from the block:
+If you run this enough times, you'll eventually see all three outputs, which are randomly selected from the block:
 
 * `Option A`
 * `Option B`
 * `Option C`
 
-You can also place block options on different lines and indent them. Here's the same code above, indented and with the options separated by line:
+You can also place block items on different lines and indent them. The following works identically to the above example:
 ```
 {
     Option A
@@ -63,7 +63,7 @@ You can also place block options on different lines and indent them. Here's the 
 }
 ```
 ###[Queries](Queries)
-Queries are used to search dictionary files provided to the Rant API for specific entries. A random entry from the results is chosen and inserted into the output. Queries are defined using triangular brackets (`< >`) with the search parameters inside.
+Queries search dictionary files provided to Rant for entries matching specific search criteria. A random entry from the results is chosen and printed. Queries are defined using angle brackets `< >`, with the search parameters inside.
 
 Here's a simple noun query used in a sentence:
 ```
