@@ -10,7 +10,7 @@ The `cmp` function compares two values and executes a code body in which the com
 * **body**: The body in which the comparison result is to be used.
 
 ##Example
-The following example runs compares five pairs of random numbers and prints the comparison results for each pair.
+The following example compares five pairs of random numbers and prints the comparison results for each pair.
 ```
 [rep:5][sep:\N]
 {
