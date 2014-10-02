@@ -17,7 +17,7 @@ The `is` function may be used inside the body of a comparison (created using the
 * **body**: The code to execute if any of the specified conditions are met.
 
 ##Example
-The following example runs compares five pairs of random numbers and prints the comparison results for each pair.
+The following example compares five pairs of random numbers and prints the comparison results for each pair.
 ```
 [rep:5][sep:\N]
 {
