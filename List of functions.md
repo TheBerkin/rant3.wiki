@@ -26,7 +26,7 @@ This article lists all available functions in the Rant language.
 |[[group]]|`[group: regex-group]`|
 |[[ifdef]]|`[ifdef: flag; @pattern]`|
 |[[ifndef]]|`[ifndef: flag; @pattern]`|
-|[[is]]|`[is: comparison-types]`|
+|[[is]]|`[is: comparison-types; @body]`|
 |[[last]]|`[last: @pattern]`|
 |[[len]]|`[len: string]`|
 |[[middle]]|`[middle: @pattern]`|
