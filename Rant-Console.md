@@ -4,7 +4,8 @@ The Rant repository includes a REPL (Read-Evaluate-Print-Loop) console applicati
 
 RantConsole accepts the following command-line arguments:
 ```
-RantConsole [-file=PATH_TO_FILE] [-nsfw]
+RantConsole [-dicpath=DICTIONARY_PATH] [-file=PATH_TO_FILE] [-nsfw]
 ```
+* `-dicpath`: Specifies the path to the vocabulary that the engine should use.
 * `-file`: Causes the application to open and execute the file at the specified path.
 * `-nsfw`: Specifies that the engine should include NSFW entries when loading dictionary files.
