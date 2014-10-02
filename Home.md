@@ -1,25 +1,38 @@
-**Rant** is a language designed for adding rich variations to text.
+**Rant** is a language for adding rich variations to text.
 
 ##Overview
-A program written in Rant is henceforth known as a 'pattern'. Patterns are composed of five main components:
+A program written in Rant is known as a **pattern**.
 
-###Plaintext
-Any regular text inserted outside of reserved tokens are printed exactly as they are written. This is a valid Rant pattern:
-```
-Hello, world!
-```
-This simply outputs "Hello, world!" when run.
+Plaintext containing no reserved characters is printed exactly as written. For example, this sentence is a valid Rant pattern.
 
 ###[Tags](Tags)
-Tags are functions that can be inlined and change how the pattern is interpreted. Tags are defined inside of brackets (`[ ]`). There are several kinds of tags: [[functions]], [[metapatterns]], [[replacers]], and [[subroutines]].
+Tags are special instructions that can be placed anywhere inside a pattern. They change various aspects of how the pattern is interpreted past that point. Tags are defined inside of square brackets (`[ ]`). There are several types of tags: [[functions]], [[metapatterns]], [[replacers]], and [[subroutines]].
 
-Here is an example of a function tag that changes capitalization.
+Here is an example using the [[caps]] function tag, which changes the capitalization of printed text:
 ```
 [caps:word]the quick brown fox jumps over the lazy dog.
 ```
 Running this code produces the following:
 ```
 The Quick Brown Fox Jumps Over The Lazy Dog.
+```
+***
+Here is a slightly more complicated example, where a list of ten random letters is printed, with one letter per line.
+```
+[rep:10][sep:\N]{\C}
+```
+The output will look similar to this:
+```
+Y
+N
+E
+Z
+I
+M
+K
+F
+Q
+T
 ```
 ###[Blocks](Blocks)
 
