@@ -29,7 +29,7 @@
 
 ####♦ Objects
 * [[Markers]]
-* [[Printing targets]]
+* [[Targets]]
 * [[Channels]]
 * [[Synchronizers]]
 * [[Flags]]
