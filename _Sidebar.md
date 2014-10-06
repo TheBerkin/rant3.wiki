@@ -2,6 +2,7 @@
 
 ####♦ API
 * [[Getting Started]]
+* [[Compiling patterns]]
 * [[Vocabulary]]
     * [[Vocabulary class]]
     * [[IVocabulary interface]]
