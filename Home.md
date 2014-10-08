@@ -1,14 +1,18 @@
-**Rant** is a language for adding rich variations to text.
+Welcome to the Rant Wiki! Here you can find language documentation, instructions on using the Rant library, and numerous code examples to get you started.
 
-##Overview
-A program written in Rant is known as a **pattern**.
+##Introduction
+Firstly, a program written in Rant is known as a **pattern**.
 
-Plaintext containing no reserved characters is printed exactly as written. For example, this sentence is a valid Rant pattern.
+Patterns are essentially expressions, in that normal text is printed exactly as written. For example, this sentence would be a perfectly valid Rant pattern.
 
-###[Tags](Tags)
-Tags are special instructions that can be placed anywhere inside a pattern. They change various aspects of how the pattern is interpreted past that point. Tags are defined inside of square brackets (`[ ]`). There are several types of tags: [[functions]], [[metapatterns]], [[replacers]], and [[subroutines]].
+There are a few different kinds of functionality available in the Rant language: Tags, blocks, queries, and arithmetic.
 
-Here is an example using the [[caps]] function tag, which changes the capitalization of printed text:
+##Language concepts
+
+###[[Tags]]
+Tags are instructions that can be placed anywhere inside a pattern. They change various aspects of how the pattern is interpreted past that point. Tags are defined inside of square brackets (`[ ]`). There are several types of tags: [[functions]], [[metapatterns]], [[replacers]], and [[subroutines]].
+
+Here is an example using the [[caps]] function, which changes the capitalization of printed text:
 ```
 [caps:word]the quick brown fox jumps over the lazy dog.
 ```
@@ -34,7 +38,7 @@ F
 Q
 T
 ```
-###[Blocks](Blocks)
+###[[Blocks]]
 
 Blocks apply specialized behavior to a section of a pattern. They can also be used to introduce branching options. Blocks are defined inside curly brackets `{ }` and any branching options are separated by pipes `|`. Here are a couple of examples:
 ```
@@ -62,7 +66,7 @@ You can also place block items on different lines and indent them. The following
     Option C
 }
 ```
-###[Queries](Queries)
+###[[Queries]]
 Queries search dictionary files provided to Rant for entries matching specific search criteria. A random entry from the results is chosen and printed. Queries are defined using angle brackets `< >`, with the search parameters inside.
 
 Here's a simple noun query used in a sentence:
