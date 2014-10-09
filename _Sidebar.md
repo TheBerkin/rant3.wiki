@@ -27,6 +27,7 @@
 * [[Escape sequences]]
 * [[Constants]]
 * [[Comments]]
+* [[Numbers]]
 
 ####♦ Objects
 * [[Markers]]
