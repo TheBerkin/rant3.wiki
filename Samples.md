@@ -1,4 +1,4 @@
-This page contains sample Rant patterns to demonstrate how different tasks may be performed using the language.
+This page contains sample Rant patterns that demonstrate how different tasks may be performed using the language.
 
 ##FizzBuzz
 The classic FizzBuzz program. 
