@@ -7,6 +7,7 @@ This article lists all available functions in the Rant language.
 |:--:|-----------|
 |[[after]]|`[after: @pattern]`|
 |[[alt]]|`[alt: @input; @alternate]`|
+|[[any]]|`[any: @input; @output]`|
 |[[arg]]|`[arg: arg-name]`|
 |[[before]]|`[before: @pattern]`|
 |[[caps]]|`[caps: mode]`|
