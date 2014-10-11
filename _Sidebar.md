@@ -39,3 +39,4 @@
 ###Resources
 * [[Dictionary format]]
 * [[Rant Console]]
+* [[Samples]]
