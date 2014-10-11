@@ -8,5 +8,11 @@ The classic FizzBuzz program.
 * Prints `Buzz` if a number is divisible by 5.
 * Prints `FizzBuzz` if a number is divisible by 15.
 ```
-[rep:100][sep:\N]{[alt:[nth:3;Fizz][nth:5;Buzz];[repnum]]}
+[rep:100][sep:\N]
+{
+    [alt:
+        [nth:3;Fizz][nth:5;Buzz];
+        [repnum]
+    ]
+}
 ```
