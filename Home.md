@@ -3,7 +3,7 @@ Welcome to the Rant Wiki! Here you can find language documentation, instructions
 ##Introduction
 Firstly, a program written in Rant is known as a **pattern**.
 
-Patterns are essentially expressions, in that normal text is printed exactly as written. For example, this sentence would be a perfectly valid Rant pattern.
+Patterns are essentially expressions, in that normal text is printed exactly as written. For example, this sentence would be a perfectly valid Rant pattern. Patterns can do much more than simply print what they say: they can introduce random variations into the output. This is especially apparent in patterns that make use of branching and other randomized elements.
 
 There are a few different kinds of functionality available in the Rant language: Tags, blocks, queries, and arithmetic.
 
