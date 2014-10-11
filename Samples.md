@@ -21,22 +21,32 @@ The classic FizzBuzz program.
 ```
 [$[word_accum:total]:
     Finding match with [arg:total] characters:\2,N
-    (@c = [arg:total]; length = 0)
+    
+    # Define counter variables.
+    (@
+        remaining = [arg:total];
+        length = 0
+    )
+    
     [rep:3][sep:,\s]
     {
         [mark:a]
-        # Metapattern to find word that fits length requirement
+        # Generate a query that matches words within the length bounds
         [?
             "<noun?/^[a-z]{"
                 # Allow any length within range for all but last word
                 [notlast:1,] 
                 # Calculate maximum word length
-                (c-([repcount]-[repnum])) 
+                (remaining - ([repcount] - [repnum]))
             "}$/>"
         ]
         [mark:b]
-        (@c -= [dist:a;b]; length += [dist:a;b])
+        
+        # Update counters with word length
+        (@remaining -= [dist:a;b]; length += [dist:a;b])
     }\2,N
+    
+    # Display a message if no match was found
     [cmp:[arg:total];(length);
         [is:different;"(Couldn't find suitable match)"]
     ]
