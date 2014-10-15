@@ -19,10 +19,14 @@ The classic FizzBuzz program.
 
 ##Listing a series of items
 ```
-[rep:[num:2;5]]
-[sep:[cmp:[repcount];2;[is:greater;,]]\s]
-[before: [notfirst:[last:and\s]]]
-[caps:first]
+[rep: [num:2;5]]
+[sep: 
+    [cmp: [repcount]; 2;
+        [is: greater; ,]
+    ]\s
+]
+[before: [notfirst: [last: and\s]]]
+[caps: first]
 {    
     \a {||<adj-appearance> }{<noun-person|animal>|<job>}
 } walk into a bar...
