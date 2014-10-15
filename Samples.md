@@ -31,6 +31,19 @@ The classic FizzBuzz program.
     \a {||<adj-appearance> }{<noun-person|animal>|<job>}
 } walk into a bar...
 ```
+###Plural-aware version
+```
+[$[if:a;cond;b;@do]:[cmp:[arg:a];[arg:b];[is:[arg:cond];[arg:do]]]]
+
+[rep: [num:1;5]]
+[sep: [$if: [repcount]; greater; 2; ,]\s]
+[before: [notfirst: [last: and\s]]]
+[after: [last: \swalk[$if: [repcount]; equal; 1; s] into a bar...]]
+[caps: first]
+{    
+    \a {||<adj-appearance> }{<noun-person|animal>|<job>}
+}
+```
 
 Example output:
 ```
