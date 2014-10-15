@@ -17,6 +17,22 @@ The classic FizzBuzz program.
 }
 ```
 
+##Listing a series of items
+```
+[rep:[num:2;5]]
+[sep:[cmp:[repcount];2;[is:greater;,]]\s]
+[before: [notfirst:[last:and\s]]]
+[caps:first]
+{    
+    \a {||<adj-appearance> }{<noun-person|animal>|<job>}
+} walk into a bar...
+```
+
+Example output:
+```
+An owl, a grasshopper, a snake, and a shady hippie walk into a bar...
+```
+
 ##Find three words that add up to a given length
 ```
 [$[word_accum:total]:
