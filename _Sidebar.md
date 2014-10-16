@@ -24,6 +24,7 @@
 * [[Queries]]
     * [[$ Modifier]]
     * [[- Filter]]
+    * [[-! Filter]]
     * [[? Filter]]
     * [[?! Filter]]
     * [[:: Carrier]]
