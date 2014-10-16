@@ -1,6 +1,6 @@
 This page contains sample Rant patterns that demonstrate how different tasks may be performed using the language.
 
-##25-digit serial number
+##25-digit random serial key
 _(a.k.a. The Easiest Keygen in the World)_
 ```
 [rep:5][sep:-]{[char: A-Z 0-9; 5]}
