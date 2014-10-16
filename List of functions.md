@@ -15,6 +15,7 @@ This article lists all available functions in the Rant language.
 |[[chance]]|`[chance: percent]`|
 |[[char]]|`[char: ranges]`|
 |[[close]]|`[close: channel-name]`|
+|[[clrt]]|`[clrt: target-name]`|
 |[[cmp]]|`[cmp: value-a; value-b; @body]`|
 |[[define]]|`[define: flag]`|
 |[[desync]]|`[desync]`|
@@ -40,6 +41,7 @@ This article lists all available functions in the Rant language.
 |[[mark]]|`[mark: marker-id]`|
 |[[match]]|`[match]`|
 |[[odd]]|`[odd: @pattern]`|
+|[[osend]]|`[osend: target-name; content]`|
 |[[out]]|`[out: channel-name; channel-visibility]`|
 |[[pin]]|`[pin: synchronizer-id]`|
 |[[rep]]|`[rep: repetitions]`|
