@@ -109,7 +109,7 @@ pickle, eraser, NOT-FOUND
 (Couldn't find suitable match)
 ```
 
-##Randomize Vowels
+##Randomize vowels in a list of names
 ```
 [rep:8][sep:\N]
 {
@@ -118,8 +118,10 @@ pickle, eraser, NOT-FOUND
         [capsinfer:[match]]{a|e|i|o|u}
     ]
 }
- 
-// Random output
+```
+
+Example output:
+```
 Moggai
 Borti
 Wolloum
