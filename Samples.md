@@ -108,3 +108,24 @@ pickle, eraser, NOT-FOUND
 
 (Couldn't find suitable match)
 ```
+
+##Randomize Vowels
+```
+[rep:8][sep:\N]
+{
+    [/[aeiou]/i:
+        <name>;
+        [capsinfer:[match]]{a|e|i|o|u}
+    ]
+}
+ 
+// Random output
+Moggai
+Borti
+Wolloum
+Udmind
+Umio
+Stuphunao
+Bildwun
+Oedrac
+```
