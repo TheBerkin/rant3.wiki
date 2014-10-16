@@ -1,5 +1,14 @@
 This page contains sample Rant patterns that demonstrate how different tasks may be performed using the language.
 
+##Print numbers 1 to 10
+```
+[rep:10][sep:,\s]{[repnum]}
+```
+
+Output:
+```
+1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+```
 ##FizzBuzz
 The classic FizzBuzz program. 
 
