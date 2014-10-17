@@ -10,6 +10,7 @@ This article lists all available functions in the Rant language.
 |[[any]]|`[any: @input; @output]`|
 |[[arg]]|`[arg: arg-name]`|
 |[[before]]|`[before: @pattern]`|
+|[[break]]|`[break]`|
 |[[caps]]|`[caps: mode]`|
 |[[capsinfer]]|`[capsinfer: infer-text]`|
 |[[chance]]|`[chance: percent]`|
