@@ -53,6 +53,7 @@ This article lists all available functions in the Rant language.
 |[[reset]]|`[reset: synchronizer-id]`|
 |[[send]]|`[send: target-name; content]`|
 |[[sep]]|`[sep: @separator]`|
+|[[src]]|`[src]`|
 |[[step]]|`[step: synchronizer-id]`|
 |[[sync]]|`[sync: synchronizer-id; syncronizer-type]`|
 |[[undef]]|`[undef: flag]`|
