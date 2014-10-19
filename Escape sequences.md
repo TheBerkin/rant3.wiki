@@ -21,6 +21,7 @@ Any reserved character, such as braces, can be escaped in order to be printed to
 |`\c`|Random lowercase letter|
 |`\C`|Random uppercase letter|
 |`\d`|Random decimal digit|
+|`\D`|Random nonzero decimal digit|
 |`\w`|Random lowercase alphanumeric character|
 |`\W`|Random uppercase alphanumeric character|
 |`\x`|Random lowercase hexadecimal digit|
