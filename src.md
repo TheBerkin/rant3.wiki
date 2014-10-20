@@ -6,6 +6,15 @@ The `src` function prints the source code of the current pattern state. It is ev
 ```
 
 ##Examples
+**Print `[src]`**
+```
+[src]
+```
+Output:
+```
+[src]
+```
+
 **Duplicate source code**
 ```
 [src][src]
