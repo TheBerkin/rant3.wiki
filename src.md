@@ -1,4 +1,4 @@
-The `src` function prints the source code of the current pattern state. It is evil. Don't use it unless you are too.
+The `src` function prints the source code of the current pattern state. It is evil. If you use it, you are also evil.
 
 ##Syntax
 ```
