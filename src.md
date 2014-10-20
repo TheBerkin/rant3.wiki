@@ -21,3 +21,10 @@ Output:
 ```
 [?[src]]
 ```
+
+***
+
+**Exponentially duplicate the source code forever**
+```
+[?[src][src]]
+```
