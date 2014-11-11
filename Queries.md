@@ -1,12 +1,27 @@
 Queries allow the incorporation of dictionaries into patterns. A query is used to search a specific dictionary with specified search criteria, then pick a random entry from the results and insert it into the output. Queries are defined within a set of triangular brackets `< ... >`.
 
+This page gives is a general overview of main query features. For more detailed information on using queries, see the following articles:
+
+###Articles
+
+* [[$ Modifier]]
+* [[- Filter]]
+* [[-! Filter]]
+* [[? Filter]]
+* [[?! Filter]]
+* [[Carriers]]
+    * [[= Carrier operator]]
+    * [[& Carrier operator]]
+    * [[! Carrier operator]]
+* [[Query macros]]
+
 ##Syntax
 ```
-<name[.subtype][$]
-    [-[!]class [|class2|...]]
-    [?/whitelist/]
-    [?!/blacklist/]
-    [::carrier]
+<name[.subtype] [$]
+    [- [!] class [| class2 | ...]]
+    [? //whitelist//]
+    [?! //blacklist//]
+    [:: carrier]
 >
 ```
 
@@ -22,7 +37,7 @@ Optional parameters are outlined in square brackets.
 |<code>&#124;</code>|OR class operator|<code>&lt;noun-tool&#124;weapon&gt;</code>|
 |`?`|Whitelist regex|`<verb?/ize$/>`|
 |`?!`|Blacklist regex|`<adj?!/ish$/>`|
-|`::`|Carrier operator|`<name-male::a>`|
+|`::`|[Carrier](Carriers)|`<name-male::=a>`|
 
 ##Subtypes
 
@@ -96,7 +111,7 @@ This results in more accurate (albeit occasionally silly) output.
 
 ##Carriers
 
-Quite often, words need to be reused in multiple places. A good example of this is a person's name, especially in dialogue. In queries, this can be done using the carrier operator (`::`). All you need is a name to identify the word you want to carry over. It can then be accessed in multiple queries using the same carrier name (given they have *exactly* the same search criteria).
+Quite often, words need to be reused or share some characteristic. A good example of this is reusing a person's name, especially in a story. In queries, this can be done using a carrier (denoted by `::`). Simply pick a name to identify the word you want to carry over. It can then be accessed in multiple queries using the same carrier name (given they have *exactly* the same search criteria).
 
 **Note:** The carrier must be the last argument in a query.
 
@@ -104,10 +119,14 @@ Carrier behavior can be easily demonstrated with a repeating block:
 
 **Code**
 ```
-[rep:6][sep:\s]{<name::example>!}
+[rep:6][sep:\s]{<name::=example>!}
 ```
 
 **Output**
 ```
 Billy! Billy! Billy! Billy! Billy! Billy!
 ```
+
+***
+
+Carriers can do more than just match words; they can rhyme and make unique selections, too. (See [[Carriers]])
