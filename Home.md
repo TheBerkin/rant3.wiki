@@ -82,11 +82,11 @@ Queries can include filtering parameters to make searching more specific. They c
 ```
 <verb.ing-violent>
 <noun.plural>
-<adj-appearance?!/\-/>
+<adj-appearance?!//\-//>
 <noun.plural
     -long
     -weapon
-    ?/(gun|rifle|pistol)/
+    ?//(gun|rifle|pistol)//
 >
 ```
 
