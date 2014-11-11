@@ -13,6 +13,7 @@ Available operators in order of descending precedence:
 |Symbol|Description|Example|
 |:--------|--------------------------------------------|---------------------|
 |`(  )`|Group. Used to manipulate precedence.|`2 * (a + b)`|
+|`|  |`|Absolute value.|`|a - b|`|
 |`++` *(postfix)*|Returns a variable's value, then increments it.|`a = x++`|
 |`--` *(postfix)*|Returns a variable's value, then decrements it.|`b = y--`|
 |`++` *(prefix)*|Adds 1 to a variable, then returns it.|`c = 2 * ++d`|
