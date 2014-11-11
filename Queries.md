@@ -30,20 +30,6 @@ Which gives us something like this:
 Bob has 3 flamingos.
 ```
 
-Some possible outputs from this pattern:
-```
-Bob has 2 leaves.
-Bob has 2 testicles.
-Bob has 5 monsters.
-Bob has 4 dollar bills.
-Bob has 5 tabletops.
-Bob has 2 ventricles.
-Bob has 2 landlords.
-Bob has 5 drills.
-Bob has 2 blueberries.
-Bob has 5 coffee tables.
-```
-
 ###Class filtering
 
 Sometimes the context words are used in requires that only specific categories of words are used, such as adjectives pertaining to appearance (i.e. shiny, bloated, hairy) or nouns for animals (i.e. dog, horse, unicorn). A number of operators are available to allow creation of very elaborate filters.
