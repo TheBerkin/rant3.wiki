@@ -15,7 +15,7 @@ The information on this page explains the general functionality of queries. For 
 
 ###Subtypes
 
-Subtypes represent different versions of a dictionary entry, such as verb tenses or pronoun variations. To specify a particular subtype to retrieve, indicate its name directly after the dictionary name separated by a dot `.`. If no subtype is specified, it defaults to the first one defined in the dictionary file.
+Subtypes represent different versions of dictionary terms, such as verb tenses or pronoun variations. To specify a particular subtype to retrieve, indicate its name directly after the dictionary name separated by a dot `.`. If no subtype is specified, it defaults to the first one defined in the dictionary file.
 
 To demonstrate how subtypes work, suppose we have a dictionary named `noun` with two subtypes, `singular` and `plural`. To insert a plural noun into the output, the following query could be used:
 ```
