@@ -1,4 +1,4 @@
-It is generally annoying and a waste of time to retype long queries when you want to reuse them. Rant offers query macros as a solution to a problem: you only have to define a query once, give it a name, and then reference it anywhere you want in your pattern.
+It is generally annoying and a waste of time to retype long queries when you want to reuse them. Rant offers **query macros** as a solution to this problem: define a query once, give it a name, and then you can reference it anywhere you want in your pattern.
 
 A macro can be defined in one of two ways:
 
