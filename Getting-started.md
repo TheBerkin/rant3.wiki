@@ -2,12 +2,12 @@ A simple REPL (Read-Evaluate-Print Loop) can be set up in a few lines of code. C
 ```cs
 private static void Main(string[] args)
 {
-    Engine engine = new Engine(Directory.Exists("dictionary") ? "dictionary" : String.Empty);
+    RantEngine engine = new RantEngine(Directory.Exists("dictionary") ? "dictionary" : String.Empty);
     while(true)
     {
         try
         {
-            Console.Write("Rant> ");
+            Console.Write("R> ");
             Console.WriteLine(engine.Do(Console.ReadLine()));
         }
         catch (Exception e)
