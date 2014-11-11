@@ -21,14 +21,13 @@ To demonstrate how subtypes work, suppose we have a dictionary named `noun` with
 ```
 <noun.plural>
 ```
-If you would rather not type the whole subtype name, you can simply type the first or last few letters followed by an wildcard `*`. Rant will select the first matching subtype.
-```
-# Matches "plural"
-<noun.p*>
-```
 Choosing `plural` will pick a random entry in the dictionary and insert its `plural` version into the output. In a sentence, it can be used in a manner similar to the following:
 ```
 Bob has [num:2;5] <noun.plural>.
+```
+Which gives us something like this:
+```
+Bob has 3 flamingos.
 ```
 
 Some possible outputs from this pattern:
