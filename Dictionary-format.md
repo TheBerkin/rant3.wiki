@@ -1,4 +1,4 @@
-Rant can load dictionaries from disk using .dic files. Dictionary files use plaintext format designed to be concise and readable. The specifics of this format are detailed here.
+Rant can load dictionaries from disk using .dic files. Dictionary files use a plaintext format designed to be concise and readable. The specifics of this format are detailed here.
 
 ##Format
 
