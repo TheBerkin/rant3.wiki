@@ -1,45 +1,19 @@
-Queries allow the incorporation of dictionaries into patterns. A query is used to search a specific dictionary with specified search criteria, then pick a random entry from the results and insert it into the output. Queries are defined within a set of triangular brackets `< ... >`.
+**Queries** allow the incorporation of dictionaries into patterns. A query is used to search a specific dictionary with specified search criteria, then pick a random entry from the results and insert it into the output. Queries are defined within a set of triangular brackets `< >`.
 
-This page gives a general overview of main query features. For more detailed information on using queries, see the following articles:
+The name of the dictionary appears first in any query, such as in this basic example:
+```
+<noun>
+```
+This queries the `noun` dictionary and returns a random entry.
 
-###Articles
+##Overview
+The information on this page explains the general functionality of queries. For more detailed information on various query features, see the following articles:
 
-* [[$ Modifier]]
-* [[- Filter]]
-* [[-! Filter]]
-* [[? Filter]]
-* [[?! Filter]]
-* [[Carriers]]
-    * [[= Carrier operator]]
-    * [[& Carrier operator]]
-    * [[! Carrier operator]]
+* [[Query filters]]
+* [[Query carriers]]
 * [[Query macros]]
 
-##Syntax
-```
-<name[.subtype] [$]
-    [- [!] class [| class2 | ...]]
-    [? //whitelist//]
-    [?! //blacklist//]
-    [:: carrier]
->
-```
-
-Optional parameters are outlined in square brackets.
-
-###Operators
-
-|Operator|Description|Example|
-|--------|-----------|-------|
-|`$`|Class exclusivity operator|`<noun$-animal>`|
-|`-`|Inside of class|`<noun-vehicle>`|
-|`-!`|Outside of class|`<noun-!body>`|
-|<code>&#124;</code>|OR class operator|<code>&lt;noun-tool&#124;weapon&gt;</code>|
-|`?`|Whitelist regex|`<verb?/ize$/>`|
-|`?!`|Blacklist regex|`<adj?!/ish$/>`|
-|`::`|[Carrier](Carriers)|`<name-male::=a>`|
-
-##Subtypes
+###Subtypes
 
 Subtypes represent different versions of a dictionary entry, such as verb tenses or pronoun variations. To specify a particular subtype to retrieve, indicate its name directly after the dictionary name separated by a dot `.`. If no subtype is specified, it defaults to the first one defined in the dictionary file.
 
@@ -71,7 +45,7 @@ Bob has 2 blueberries.
 Bob has 5 coffee tables.
 ```
 
-##Class filtering
+###Class filtering
 
 Sometimes the context words are used in requires that only specific categories of words are used, such as adjectives pertaining to appearance (i.e. shiny, bloated, hairy) or nouns for animals (i.e. dog, horse, unicorn). A number of operators are available to allow creation of very elaborate filters.
 
@@ -109,7 +83,7 @@ Stan crawled down the street on his way to Vince's house.
 
 This results in more accurate (albeit occasionally silly) output.
 
-##Carriers
+###Carriers
 
 Quite often, words need to be reused or share some characteristic. A good example of this is reusing a person's name, especially in a story. In queries, this can be done using a carrier (denoted by `::`). Simply pick a name to identify the word you want to carry over. It can then be accessed in multiple queries using the same carrier name (given they have *exactly* the same search criteria).
 
@@ -129,4 +103,4 @@ Billy! Billy! Billy! Billy! Billy! Billy!
 
 ***
 
-Carriers can do more than just match words; they can rhyme and make unique selections, too. (See [[Carriers]])
+Carriers can do more than just match words; they can rhyme and make unique selections, too. (See [[Query Carriers]])
