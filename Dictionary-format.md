@@ -26,7 +26,7 @@ What each line means:
 
 ###Entry list
 
-The entry list describes all the entries in the dictionary, along with their properties. Entries begin with a right angle bracket (`>`). A simple entry for a noun might look like this:
+The entry list describes all the entries in the dictionary, along with their properties. Entries begin with a right angle bracket (`>`), followed by the terms for each defined subtype, separated with forward slashes (`/`). A simple entry for a noun might look like this:
 ```
 > gorilla/gorillas
 ```
