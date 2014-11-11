@@ -86,12 +86,12 @@ An owl, a grasshopper, a snake, and a shady hippie walk into a bar...
         [mark:a]
         # Generate a query that matches words within the length bounds
         [?
-            "<noun?/^[a-z]{"
+            "<noun?//^[a-z]{"
                 # Allow any length within range for all but last word
                 [notlast:1,] 
                 # Calculate maximum word length
                 (remaining - ([repcount] - [repnum]))
-            "}$/>"
+            "}$//>"
         ]
         [mark:b]
         
@@ -133,7 +133,7 @@ pickle, eraser, NOT-FOUND
 ```
 [rep:8][sep:\N]
 {
-    [/[aeiou]/i:
+    [//[aeiou]//i:
         <name>;
         [capsinfer:[match]]{a|e|i|o|u}
     ]
