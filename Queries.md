@@ -1,6 +1,6 @@
 Queries allow the incorporation of dictionaries into patterns. A query is used to search a specific dictionary with specified search criteria, then pick a random entry from the results and insert it into the output. Queries are defined within a set of triangular brackets `< ... >`.
 
-This page gives is a general overview of main query features. For more detailed information on using queries, see the following articles:
+This page gives a general overview of main query features. For more detailed information on using queries, see the following articles:
 
 ###Articles
 
