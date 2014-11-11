@@ -30,9 +30,9 @@ Which gives us something like this:
 Bob has 3 flamingos.
 ```
 
-###Class filtering
+###Filtering
 
-Sometimes the context words are used in requires that only specific categories of words are used, such as adjectives pertaining to appearance (i.e. shiny, bloated, hairy) or nouns for animals (i.e. dog, horse, unicorn). A number of operators are available to allow creation of very elaborate filters.
+Sometimes the context words are used in requires that only specific categories of words are used, such as adjectives pertaining to appearance (i.e. shiny, bloated, hairy) or nouns for animals (i.e. dog, horse, unicorn). A number of operators are available to allow the creation of very elaborate filters.
 
 Consider the following pattern, which generates a sentence describing a man named Stan is going to visit his friend Vince. Suppose we want to randomize the verb used to describe his movement, but we need to make sure we exclude all verbs that don't describe movement.
 
