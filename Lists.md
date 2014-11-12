@@ -23,7 +23,7 @@ The following is a list of functions for list manipulation, along with their syn
 |`[%lst +^% other]`|Prepend items from `other` list to `lst`.|
 |`[%lst = other]`|Replace items in `lst` with items in `other`.|
 |`[%lst ! value]`|Remove the specified value from `lst`.|
-|`[%lst !@ index]`|Remove the item at the specified index from `lst`.|
+|`[%lst !@ index]`|Remove item at the specified index from `lst`.|
 |`[%lst !^]`|Remove the first item in `lst`.|
 |`[%lst !$]`|Remove the last item in `lst`.|
 |`[%lst $^]`|Reverse the items in `lst`.|
