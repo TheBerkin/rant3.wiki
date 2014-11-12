@@ -40,7 +40,7 @@
 * [[Synchronizers]]
 * [[Flags]]
 
-###Resources
+####♦ Resources
 * [[Dictionary format]]
 * [[Rant Console]]
 * [[Samples]]
