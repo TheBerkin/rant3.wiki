@@ -29,7 +29,7 @@ The following is a list of functions for list manipulation, along with their syn
 |`[%lst $^]`|Reverse the items in `lst`.|
 |`[%lst $]`|Print the number of items in `lst`.|
 |`[%lst @ index]`|Print the item at the specified index in `lst`.|
-|`[%lst @? value]`|Print the index of the specified value in `lst`. Prints -1 if not found.|
+|`[%lst @? value]`|Print the index of the specified value in `lst`.<br/> Prints -1 if not found.|
 |`[%lst @^]`|Print the first item in `lst`.|
 |`[%lst @$]`|Print the last item in `lst`.|
 |`{%lst}`|Use `lst` as a block.|
