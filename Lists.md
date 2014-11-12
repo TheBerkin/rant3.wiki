@@ -17,9 +17,9 @@ The following is a list of functions for list manipulation, along with their syn
 |`[%:lst]`|Create a **local** list named `lst`.|
 |`[%=lst]`|Create a **global** list named `lst`.|
 |`[%!lst]`|Clear list `lst`.|
-|`[%lst + a[;b...]]`|Append specified values to `lst`.|
+|`[%lst + a[;b..]]`|Append specified values to `lst`.|
 |`[%lst +% other]`|Append items from `other` list to `lst`.|
-|`[%lst +^ a[;b...]]`|Prepend specified values to `lst`.|
+|`[%lst +^ a[;b..]]`|Prepend specified values to `lst`.|
 |`[%lst +^% other]`|Prepend items from `other` list to `lst`.|
 |`[%lst = other]`|Replace items in `lst` with items in `other`.|
 |`[%lst ! value]`|Remove the specified value from `lst`.|
