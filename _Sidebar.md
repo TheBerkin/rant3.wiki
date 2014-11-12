@@ -21,6 +21,7 @@
     * [[Metapatterns]]
     * [[Subroutines]]
     * [[Replacers]]
+    * [[Lists]]
 * [[Queries]]  
     * [[Query filters]]
     * [[Query carriers]]
