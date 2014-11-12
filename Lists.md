@@ -21,7 +21,7 @@ The following is a list of functions for list manipulation, along with their syn
 |`[%lst +% other]`|Append items from `other` list to `lst`.|
 |`[%lst +^ a[; b...]]`|Prepend specified values to `lst`.|
 |`[%lst +^% other]`|Prepend items from `other` list to `lst`.|
-|`[%kst =@ index; value`|Set the item at `index` to `value` in `lst`.|
+|`[%lst =@ index; value`|Set the item at `index` to `value` in `lst`.|
 |`[%lst = other]`|Replace items in `lst` with items in `other`.|
 |`[%lst ! value]`|Remove the specified value from `lst`.|
 |`[%lst !@ index]`|Remove the item at the specified index from `lst`.|
