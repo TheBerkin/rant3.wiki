@@ -39,7 +39,7 @@ This article lists all available functions in the Rant language.
 |[[nth]]|`[nth: interval; offset; @pattern]`|
 |[[num]]|`[num: min; max]`|
 |[[numfmt]]|`[numfmt: format-name]`|
-|[[mark]]|`[mark: marker-id]`|
+|[[mark]]|`[mark: marker-name]`|
 |[[match]]|`[match]`|
 |[[odd]]|`[odd: @pattern]`|
 |[[osend]]|`[osend: target-name; content]`|
