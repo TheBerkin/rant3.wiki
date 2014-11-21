@@ -80,9 +80,18 @@ I could really use a nuclear missile right now.
 
 Queries can include filtering parameters to make searching more specific. They can also pick a certain version of a word, like the past tense of a verb or the plural of a noun. Here are a few examples:
 ```
+<name>
+```
+```
 <verb.ing-violent>
+```
+```
 <noun.plural>
+```
+```
 <adj-appearance?!//\-//>
+```
+```
 <noun.plural
     -long
     -weapon
