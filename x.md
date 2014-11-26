@@ -1,4 +1,4 @@
-The `x` (a.k.a. `sync`) function configures and optionally queues a synchronizer for the next block. Block synchronization is an important and highly versatile feature of Rant that allows different parts of a pattern to communicate in complex ways.
+The `x` (a.k.a. `sync`) function configures and optionally queues a [synchronizer](synchronizers) for the next block. Block synchronization is an important and highly versatile feature of Rant that allows different parts of a pattern to communicate in complex ways.
 
 ##Syntax 1
 ```
