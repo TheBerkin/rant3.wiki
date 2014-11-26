@@ -53,7 +53,6 @@ This article lists all available functions in the Rant language.
 |[[src]]|`[src]`|
 |[[step]]|`[step: synchronizer-id]`|
 |[[undef]]|`[undef: flag]`|
-
 |[[x]]|`[x: synchronizer-id; synchronizer-type]` or `[x: synchronizer-id]`|
 |[[xnew]]|`[xnew: synchronizer-id; synchronizer-type]`|
 |[[xnone]]|`[xnone]`|
