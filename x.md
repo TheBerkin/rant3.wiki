@@ -29,7 +29,7 @@ Queues an existing synchronizer.
 
 **Locked synchronization**
 ```
-[sync:gender;locked]{Stanley|Linda} is a [sync:gender;locked]{man|woman}.
+[x:gender;locked]{Stanley|Linda} is a [x:gender;locked]{man|woman}.
 ```
 
 **Outcome A**
