@@ -1,4 +1,4 @@
-Synchronizers are state objects used to manipulate how blocks select items. They are created using the [[x]] function. Among their many uses are synchronizing selections between several blocks, causing blocks to select different items each time, and forcing items to be selected in order.
+Synchronizers are state objects used to manipulate how blocks select items. They are created using the [`x`](x) function. Among their many uses are synchronizing selections between several blocks, causing blocks to select different items each time, and forcing items to be selected in order.
 
 When `x` is called, the resulting synchronizer will be applied to the next block encountered in the pattern. If the next block is a repeater, it will be applied to every iteration. 
 
