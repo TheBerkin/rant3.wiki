@@ -43,7 +43,6 @@ This article lists all available functions in the Rant language.
 |[[odd]]|`[odd: @pattern]`|
 |[[osend]]|`[osend: target-name; content]`|
 |[[out]]|`[out: channel-name; channel-visibility]`|
-
 |[[rep]]|`[rep: repetitions]`|
 |[[repcount]]|`[repcount]`|
 |[[repindex]]|`[repindex]`|
