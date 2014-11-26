@@ -6,6 +6,20 @@ A dictionary is made up of a **header** and an **entry list**. The header is sim
 
 Although this article uses separate lines for all directives, entries and properties, line breaks are optional. They are used here for the sake of clarity (but the standard dictionary uses them, too).
 
+###Comments
+You can insert comments anywhere in a dictionary file by adding an `@` symbol and writing your comment after it. Comments span the rest of the line after the `@`. Here is an example:
+
+```
+#version 2
+#name adj
+#subs normal ness
+
+@ This is a comment
+
+> sensible/sensibility @ Inline comment
+  | pron SEN-suh-buhl/sen-suh-BIL-i-tee @ Another inline comment
+```
+
 ###Header
 
 The header must appear at the very top of the file.
