@@ -1,9 +1,11 @@
-The `sync` function configures and queues a synchronizer for the next block. Block synchronization is an important and highly versatile feature of Rant that allows different parts of a pattern to communicate in complex ways.
+The `x` (a.k.a. `sync`) function configures and optionally queues a synchronizer for the next block. Block synchronization is an important and highly versatile feature of Rant that allows different parts of a pattern to communicate in complex ways.
 
-##Syntax
+##Syntax 1
 ```
-[sync: synchronizer-id; synchronizer-type]
+[x: synchronizer-id; synchronizer-type]
 ```
+###Description
+Creates and queues a new synchronizer. If the synchronizer name is in use, the existing synchronizer will be queued.
 ###Parameters
 * **synchronizer-id**: The ID of the synchronizer.
 * **synchronizer-type**: The synchronization type to assign to the synchronizer.
@@ -12,6 +14,16 @@ The `sync` function configures and queues a synchronizer for the next block. Blo
     * `cdeck` (short for "cyclic deck"): Similar to `deck`, but repeats the same index order every cycle.
     * `ordered`: Pick items from left to right.
     * `reverse`: Pick items from right to left.
+
+##Syntax 2
+
+```
+[x: synchronizer-id]
+```
+###Description
+Queues an existing synchronizer.
+###Parameters
+* **synchronizer-id**: The ID of the synchronizer.
 
 ##Examples
 
@@ -34,7 +46,7 @@ Linda is a woman.
 ```
 [rep:4][sep:\n]
 {
-    [rep:8][sep:\s][sync:letters;deck]{A|B|C|D|E|F|G|H}
+    [rep:8][sep:\s][x:letters;deck]{A|B|C|D|E|F|G|H}
 }
 ```
 ```
@@ -48,7 +60,7 @@ C E H A B F G D
 ```
 [rep:4][sep:\n]
 {
-    [rep:8][sep:\s][sync:letters;cdeck]{A|B|C|D|E|F|G|H}
+    [rep:8][sep:\s][x:letters;cdeck]{A|B|C|D|E|F|G|H}
 }
 
 ```
