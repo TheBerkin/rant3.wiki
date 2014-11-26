@@ -19,7 +19,6 @@ This article lists all available functions in the Rant language.
 |[[clrt]]|`[clrt: target-name]`|
 |[[cmp]]|`[cmp: value-a; value-b; @body]`|
 |[[define]]|`[define: flag]`|
-|[[desync]]|`[desync]`|
 |[[dist]]|`[dist: marker-a; marker-b]`|
 |[[else]]|`[else: @pattern]`|
 |[[even]]|`[even: @pattern]`|
@@ -44,17 +43,21 @@ This article lists all available functions in the Rant language.
 |[[odd]]|`[odd: @pattern]`|
 |[[osend]]|`[osend: target-name; content]`|
 |[[out]]|`[out: channel-name; channel-visibility]`|
-|[[pin]]|`[pin: synchronizer-id]`|
+
 |[[rep]]|`[rep: repetitions]`|
 |[[repcount]]|`[repcount]`|
 |[[repindex]]|`[repindex]`|
 |[[repnum]]|`[repnum]`|
-|[[reseed]]|`[reseed: synchronizer-id; seed]`|
-|[[reset]]|`[reset: synchronizer-id]`|
 |[[send]]|`[send: target-name; content]`|
 |[[sep]]|`[sep: @separator]`|
 |[[src]]|`[src]`|
 |[[step]]|`[step: synchronizer-id]`|
-|[[sync]]|`[sync: synchronizer-id; syncronizer-type]`|
 |[[undef]]|`[undef: flag]`|
-|[[unpin]]|`[unpin: synchronizer-id]`|
+
+|[[x]]|`[x: synchronizer-id; synchronizer-type]` or `[x: synchronizer-id]`|
+|[[xnew]]|`[xnew: synchronizer-id; synchronizer-type]`|
+|[[xnone]]|`[xnone]`|
+|[[xpin]]|`[xpin: synchronizer-id]`|
+|[[xreset]]|`[xreset: synchronizer-id]`|
+|[[xseed]]|`[xseed: synchronizer-id; seed]`|
+|[[xunpin]]|`[xunpin: synchronizer-id]`|
