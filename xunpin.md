@@ -1,8 +1,8 @@
-The `unpin` function unpins the specified synchronizer and allows it to automatically iterate again.
+The `xunpin` function unpins the specified synchronizer and allows it to automatically iterate again.
 
 ##Syntax
 ```
-[unpin: synchronizer-id]
+[xunpin: synchronizer-id]
 ```
 ###Parameters
 * **synchronizer-id**: The ID of the synchronizer to unpin.
@@ -14,26 +14,27 @@ This example demonstrates the difference in behavior after a pinned block is unp
 [$[letters] : {A|B|C|D|E|F|G|H}]
 
 Pinned:\N
-[pin:example]
+[xnew:example;ordered]
+[xpin:example]
 [rep:8][sep:\N]
 {
     [rep:3][sep:\s]
     {
-        [sync:example;ordered][$letters]
+        [x:example][$letters]
     }
-    [step:example]
+    [xstep:example]
 }
 
-[reset:example]
+[xreset:example]
 
 \2,N
 Unpinned:\N
-[unpin:example]
+[xunpin:example]
 [rep:8][sep:\N]
 {
     [rep:3][sep:\s]
     {
-        [sync:example;ordered][$letters]
+        [x:example][$letters]
     }
 }
 ```
