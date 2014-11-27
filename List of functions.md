@@ -10,6 +10,7 @@ This article lists all available functions in the Rant language.
 |[[any]]|`[any: @primary; @secondary]`|
 |[[arg]]|`[arg: arg-name]`|
 |[[before]]|`[before: @pattern]`|
+|[[branch]]|`[branch: seed]` or `[branch: seed; @scope]`|
 |[[break]]|`[break]`|
 |[[caps]]|`[caps: mode]`|
 |[[capsinfer]]|`[capsinfer: infer-text]`|
@@ -31,6 +32,7 @@ This article lists all available functions in the Rant language.
 |[[is]]|`[is: conditions; @body]`|
 |[[last]]|`[last: @pattern]`|
 |[[len]]|`[len: string]`|
+|[[merge]]|`[merge]`|
 |[[middle]]|`[middle: @pattern]`|
 |[[notfirst]]|`[notfirst: @pattern]`|
 |[[notlast]]|`[notlast: @pattern]`|
