@@ -11,6 +11,6 @@ This can be rather annoying to read. It can be shortened to this:
 The two snippets are functionally identical, but the latter is much more readable.
 
 ##List of powers
-* **k**: Thousand (e.g. `10k`)
-* **M**: Million. (e.g. `1.1M`)
-* **B**: Billion. (e.g. `4B`)
+* **k**: Thousand (e.g. `10k`).
+* **M**: Million (e.g. `1.1M`).
+* **B**: Billion (e.g. `4B`).
