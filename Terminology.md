@@ -1,0 +1,39 @@
+This article lists and explains common terms used in Rant.
+
+##Terms
+
+###Block
+A section of a pattern that can contain multiple patterns, of which one is randomly chosen (unless otherwise specified using block attributes).
+
+###Block attributes
+Modifiable properties, such as repetition count, which will be applied to the next block.
+
+###Flag
+A named boolean value that can be toggled on or off to control execution of parts of a pattern.
+
+###List
+A mutable collection of strings.
+
+###Marker
+A location in generated output that can be used to count characters between two points. Created using the [`mark`](mark) function.
+
+###Metapattern
+A pattern that is interpreted twice; in other words, it is interpreted, and then the output is interpreted again.
+
+###Pattern
+Code written in Rant.
+
+###Repeater
+A block affected by the [`rep`](rep) function.
+
+###Replacer
+A specialized function that uses a regular expression to replace parts of an output before it is printed.
+
+###Subtype
+A specific term in a dictionary entry (e.g. singular vs. plural noun).
+
+###Synchronizer
+A block attribute that affects element selection behavior. Handled by the [`x*`](x) function family.
+
+###Target
+An location in generated output that can be modified using functions like [`send`](send) and [`osend`](osend).
