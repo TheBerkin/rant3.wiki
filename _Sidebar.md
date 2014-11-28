@@ -41,6 +41,7 @@
 * [[Flags]]
 
 ####♦ Resources
+* [[Terminology]]
 * [[Dictionary format]]
 * [[Rant Console]]
 * [[Samples]]
