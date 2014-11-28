@@ -25,6 +25,7 @@ This article lists all available functions in the Rant language.
 |[[even]]|`[even: @pattern]`|
 |[[extern]]|`[extern: hook-name; ...]`|
 |[[first]]|`[first: @pattern]`|
+|[[g]]|`[g]` or `[g: new-generation]`|
 |[[get]]|`[get: target-name]`|
 |[[group]]|`[group: regex-group]`|
 |[[ifdef]]|`[ifdef: flag; @pattern]`|
