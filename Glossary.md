@@ -1,7 +1,5 @@
 This article lists and explains common terms used in Rant.
 
-##Terms
-
 ###Block
 A section of a pattern that can contain multiple patterns, of which one is randomly chosen (unless otherwise specified using block attributes).
 
