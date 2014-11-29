@@ -1,7 +1,7 @@
 This article lists and explains common terms used in Rant.
 
 ###Block
-A section of a pattern that can contain multiple patterns, of which one is randomly chosen (unless otherwise specified using block attributes).
+A closed section of a pattern that can contain multiple distinct bodies of code, of which one is randomly chosen for execution (unless otherwise specified using block attributes).
 
 ###Block attributes
 Modifiable properties, such as repetition count, which will be applied to the next block.
