@@ -4,7 +4,7 @@ This article lists and explains common terms used in Rant.
 A closed section of a pattern that can contain multiple distinct bodies of code, one of which is randomly chosen for execution (unless otherwise specified using block attributes).
 
 ###Block attributes
-Modifiable properties, such as repetition count, which will be applied to the next block.
+Modifiable properties, such as repetition count and selection behavior, which will be applied to the next block.
 
 ###Channel
 A single output stream from a pattern.
