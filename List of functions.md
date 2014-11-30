@@ -12,8 +12,8 @@ This article lists all available functions in the Rant language.
 |[[before]]|`[before: @pattern]`|
 |[[branch]]|`[branch: seed]` or `[branch: seed; @scope]`|
 |[[break]]|`[break]`|
-|[[caps]]|`[caps: mode]`|
 |[[capsinfer]]|`[capsinfer: infer-text]`|
+|[[case]]|`[case: mode]`|
 |[[chance]]|`[chance: percent]`|
 |[[char]]|`[char: ranges]`|
 |[[close]]|`[close: channel-name]`|
