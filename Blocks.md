@@ -93,3 +93,15 @@ As with regular blocks, nesting works with block attributes as well:
 9 3 1 6 7 2 7 4 3 5
 8 5 5 9 4 9 6 5 0 4
 ```
+
+###Weighting
+Weight values can be added to block elements to make them appear more or less frequently than others. Weights only work with random selection, and do not affect synchronizer behavior.
+
+To add a weight to a block element, prepend its contents with the weight value inside two asterisks, like this:
+```
+{
+    Normal|
+    *0.1* Rare|  # 1/10 as likely to occur as "Normal"
+    *10* Common  # 10 times more likely to occur than "Normal"
+}
+```
