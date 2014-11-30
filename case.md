@@ -1,27 +1,27 @@
-The `caps` function sets the current capitalization mode for all active output channels.
+The `case` function (formerly `caps`) sets the current capitalization mode for all active output channels.
 
 ##Syntax
 ```
-[caps: mode]
+[case: mode]
 ```
 ###Parameters
 * **mode**: The capitalization mode to use.
     * `none`: Don't modify the output.
     * `lower`: Convert output to lowercase.
     * `upper`: Convert output to uppercase.
-    * `word`: Capitalize the first letter of every word.
+    * `title`: Capitalizes using Title Case.
     * `first`: Capitalize the next letter.
 
 ##Usage
 The following example demonstrates the behavior of each capitalization format listed above.
 ```
-[rep:each][sep:[caps:none]\N][sync:example;ordered]
+[rep:each][sep:[case:none]\N][sync:example;ordered]
 {
     None: Hello, world!|
-    Lower: [caps:lower]Hello, World!|
-    Upper: [caps:upper]Hello, world!|
-    Word: [caps:word]hello, world!|
-    First: [caps:first]hello, world!
+    Lower: [case:lower]Hello, World!|
+    Upper: [case:upper]Hello, world!|
+    Word: [case:word]hello, world!|
+    First: [case:first]hello, world!
 }
 ```
 ```
