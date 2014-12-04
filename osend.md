@@ -1,0 +1,1 @@
+The `osend` function is the same as the [`send`](https://github.com/TheBerkin/Rant/wiki/send) function except instead of appending the input to the printing target, it replaces all previous text.
