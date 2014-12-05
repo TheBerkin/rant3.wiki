@@ -23,5 +23,5 @@ AAAAAAAAAA BBBBBB CCCCCC DDDDD EEEE FFFFFFFFFFFF GGG HH
 ```
 
 ##See also
-* [[pin]]
-* [[unpin]]
+* [[xpin]]
+* [[xunpin]]
