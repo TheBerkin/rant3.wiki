@@ -20,7 +20,7 @@ Here is an example using the [[case]] function, which changes the capitalization
 ```
 Running this code produces the following:
 ```
-The Quick Brown Fox Jumps Over The Lazy Dog.
+The Quick Brown Fox Jumps Over the Lazy Dog.
 ```
 ***
 Here is a slightly more complicated example, where a list of ten random letters is printed, with one letter per line.
