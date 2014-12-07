@@ -1,5 +1,7 @@
 Welcome to the Rant Wiki! Here you can find language documentation, instructions on using the Rant library, and numerous code examples to get you started.
 
+For a quick guide on integrating Rant into a C# application, [see here](Getting started).
+
 ##Introduction
 Firstly, a program written in Rant is known as a **pattern**.
 
