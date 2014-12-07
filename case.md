@@ -20,7 +20,7 @@ The following example demonstrates the behavior of each capitalization format li
     None: Hello, world!|
     Lower: [case:lower]Hello, World!|
     Upper: [case:upper]Hello, world!|
-    Word: [case:word]hello, world!|
+    Title: [case:title]hello, world!|
     First: [case:first]hello, world!
 }
 ```
@@ -28,6 +28,6 @@ The following example demonstrates the behavior of each capitalization format li
 None: Hello, world!
 Lower: hello, world!
 Upper: HELLO, WORLD!
-Proper: Hello, World!
+Title: Hello, World!
 First: Hello, world!
 ```
