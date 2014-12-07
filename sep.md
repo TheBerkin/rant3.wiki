@@ -1,4 +1,4 @@
-The `sep` function specifies a separator pattern to evaluate between block repetitions. It is intended to be used in combination with the [[rep]] tag.
+The `sep` function specifies a separator pattern to evaluate between block repetitions. It is intended to be used in combination [[rep]].
 
 ##Syntax
 ```
