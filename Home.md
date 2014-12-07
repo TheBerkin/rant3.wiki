@@ -14,9 +14,9 @@ There are a few different kinds of functionality available in the Rant language:
 ###[[Tags]]
 Tags are instructions that can be placed anywhere inside a pattern. They change various aspects of how the pattern is interpreted past that point. Tags are defined inside of square brackets (`[ ]`). There are several types of tags: [[functions]], [[metapatterns]], [[replacers]], [list functions](Lists), and [[subroutines]].
 
-Here is an example using the [[caps]] function, which changes the capitalization of printed text:
+Here is an example using the [[case]] function, which changes the capitalization of printed text:
 ```
-[caps:word]the quick brown fox jumps over the lazy dog.
+[case:title]the quick brown fox jumps over the lazy dog.
 ```
 Running this code produces the following:
 ```
