@@ -26,7 +26,7 @@ Any reserved character, such as braces, can be escaped in order to be printed to
 |`\W`|Random uppercase alphanumeric character|
 |`\x`|Random lowercase hexadecimal digit|
 |`\X`|Random uppercase hexadecimal digit|
-|`\uXXXX`|Unicode character (replace `XXXX` with hexadecimal code for desired character)|
+|`\uFFFF`|Unicode character (replace `FFFF` with hexadecimal code for desired character)|
 
 ##Quantifiers
 An escape sequence can be instructed to output more than one of the specified character by adding a quantifier before it. A quantifier is a number that indicates the how many times to repeat the character being printed. Randomized characters like `\c` will give varied output for each repetition.
