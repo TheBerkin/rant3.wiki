@@ -3,7 +3,7 @@
 ####♦ API
 * [[Getting Started]]
 * [[Compiling patterns]]
-* [[Vocabulary]]
+* [[Dictionary loading]]
     * [[Query class]]
 * [[Handling output]]
     * [[Output class]]
