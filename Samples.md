@@ -44,7 +44,7 @@ The classic FizzBuzz program.
 
 ##Approximate Euler's number (E)
 ```
-(@e=f=1)[r:1k]{(@f*=[rn];e+=1/f)}(e)
+``e=f=1``[r:1k]{``e+=/(f*=[rn])``}`e`
 ```
 Outputs `2.71828182845905`.
 
@@ -87,10 +87,10 @@ An owl, a grasshopper, a snake, and a shady hippie walk into a bar...
     Finding match with [arg:total] characters:\2,N
     
     # Define counter variables.
-    (@
+    ``
         remaining = [arg:total];
         length = 0
-    )
+    ``
     
     [rep:3][sep:,\s]
     {
@@ -101,18 +101,18 @@ An owl, a grasshopper, a snake, and a shady hippie walk into a bar...
                 # Allow any length within range for all but last word
                 [notlast:1,] 
                 # Calculate maximum word length
-                (remaining - ([repcount] - [repnum]))
+                `remaining - ([repcount] - [repnum])`
             "}$//>"
         ]
         [mark:b]
         
         # Update counters with word length
-        (@remaining -= [dist:a;b]; length += [dist:a;b])
+        ``remaining -= [dist:a;b]; length += [dist:a;b]``
     }\2,N
     
     # Display a message if no match was found
-    [cmp:[arg:total];(length);
-        [is:different;"(Couldn't find suitable match)"]
+    [cmp:[arg:total];`length`;
+        [is:different;(Couldn't find suitable match)]
     ]
 ]
 ```
