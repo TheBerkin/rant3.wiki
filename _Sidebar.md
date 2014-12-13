@@ -4,8 +4,6 @@
 * [[Getting Started]]
 * [[Compiling patterns]]
 * [[Vocabulary]]
-    * [[RantVocabulary class]]
-    * [[IRantVocabulary interface]]
     * [[Query class]]
 * [[Handling output]]
     * [[Output class]]
