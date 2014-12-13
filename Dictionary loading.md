@@ -1,6 +1,6 @@
 In order to insert random words into patterns, Rant requires a dictionary. The API provides two methods of adding dictionary data to an `RantEngine` instance: using the built-in [`RantDictionary`](RantDictionary class) type, or implementing a custom dictionary using the [`IRantDictionary`](IRantDictionary interface) interface.
 
-#Loading vocabulary from a directory
+#Loading dictionaries from a directory
 The `RantEngine` class provides two constructors for loading dictionary (*.dic) files from a directory.
 ```cs
 public RantEngine(string vocabularyPath)
