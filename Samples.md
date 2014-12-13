@@ -37,7 +37,13 @@ The classic FizzBuzz program.
 }
 ```
 
-##Listing a series of items
+##Approximate Euler's number (E)
+```
+(@e=f=1)[r:1k]{(@f*=[rn];e+=1/f)}(e)
+```
+Outputs `2.71828182845905`.
+
+##List a series of items
 ```
 [rep: [num:2;5]]
 [sep: 
