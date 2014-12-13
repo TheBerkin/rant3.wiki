@@ -20,7 +20,7 @@ Example output:
 O34KQ-9M643-F7AH6-286HG-VH9Z6
 ```
 
-##Random UTF-8 character
+##Random UTF-16 character
 ```
 [?\\u\4,x]
 ```
