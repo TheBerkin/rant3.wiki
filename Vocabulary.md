@@ -1,4 +1,4 @@
-In order to insert random words into patterns, Rant requires a **vocabulary**, or collection of dictionaries. The API provides two methods of adding vocabulary to an `RantEngine` instance: using the built-in [`Vocabulary`](Vocabulary class) type, or implementing a custom vocabulary using the [`IVocabulary`](IVocabulary interface) interface.
+In order to insert random words into patterns, Rant requires a dictionary. The API provides two methods of adding dictionary data to an `RantEngine` instance: using the built-in [`RantDictionary`](RantDictionary class) type, or implementing a custom dictionary using the [`IRantDictionary`](IRantDictionary interface) interface.
 
 #Loading vocabulary from a directory
 The `RantEngine` class provides two constructors for loading dictionary (*.dic) files from a directory.
@@ -16,8 +16,8 @@ public RantEngine(string vocabularyPath, NsfwFilter filter)
     * `NsfwFilter.Disallow`: Do not load entries marked as NSFW.
 
 ###Example
-The following example code loads vocabulary from a directory named `vocab`, and then queries the `noun` list.
+The following example code loads vocabulary from a directory named `dictionary`, and then queries the `noun` list.
 ```cs
-var engine = new RantEngine("vocab");
+var engine = new RantEngine("dictionary");
 Console.WriteLine(engine.Do("John has [num:2;10] <noun.plural>"));
 ```
