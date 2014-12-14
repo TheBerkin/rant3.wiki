@@ -1,10 +1,10 @@
-Rant can evaluate basic mathematical expressions and statements. All arithmetic operations are enclosed in single- or double-apostrophes ``` ` ... ` ```. Elements such as tags or blocks may be included in arithmetic statements and expressions; they will be interpreted down to their outputs before any mathematical operations are performed.
+Rant can evaluate basic mathematical expressions and statements. All math operations are enclosed in single- or double-backticks``` ` ... ` ```. Elements such as tags or blocks may be included in arithmetic statements and expressions; they will be interpreted down to their outputs before any mathematical operations are performed.
 
 ##Types
-There are two kinds of arithmetic in Rant:
+There are two kinds of math literals in Rant:
 
 * **Expressions**: Expressions, when evaluated, print their result to the output. An expression such as ``` `2 + 2` ``` will print 4, while something like ``` `2 * [num:0;10]` ``` will print any even number between 0 and 20.
-* **Statements**: These do not affect the output, and can contain multiple expressions. Each statement must end with a semicolon `;`, though this is optional on the last one in the set. Their non-returning property makes them idea for defining variables. An expression can be marked as a statement by using double-apostrophes. Example: ``` ``myVar = 20; myOtherVar = 42`` ```
+* **Statements**: These do not affect the output, and can contain multiple expressions. Each statement must end with a semicolon `;`, though this is optional on the last one in the set. Their non-returning property makes them idea for defining variables. An expression can be marked as a statement by using double-backticks. Example: ``` ``myVar = 20; myOtherVar = 42`` ```
 
 ##Operators
 
