@@ -1,7 +1,7 @@
 *(An `@` in front of a parameter name indicates that the argument is passed to the function as a token stream that is interpreted once for every `[arg]` call. No `@` means that the argument is interpreted to a string before being passed.)*
 
 |Name|Syntax|
-|:--:|-----------|
+|:---|-----------|
 |[[after]]|`[after: @pattern]`|
 |[[alt]]|`[alt: @primary; @secondary]`|
 |[[any]]|`[any: @primary; @secondary]`|
