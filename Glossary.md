@@ -27,6 +27,9 @@ A pattern that is interpreted twice; in other words, it is interpreted, and then
 ###Pattern
 Code written in Rant.
 
+###Query
+A function that searches an external dictionary according to a set of criteria and returns a random entry from the pool of results.
+
 ###Repeater
 A block affected by the [`rep`](rep) function.
 
