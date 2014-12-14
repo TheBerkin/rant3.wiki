@@ -102,9 +102,9 @@ Queries can include filtering parameters to make searching more specific. They c
 ```
 
 ###[[Arithmetic]]
-Rant supports basic arithmetic functionality, which can be used to provide extra dynamics to tag arguments and the output itself. Math operations are enclosed in single- or double-apostrophes ``` ` ... ` ```. They may include inlined tags and blocks, which are interpreted before evaluation.
+Rant supports basic arithmetic functionality, which can be used to provide extra dynamics to tag arguments and the output itself. Math operations are enclosed in single- or double-backticks``` ` ... ` ```. They may include inlined tags and blocks, which are interpreted before evaluation.
 
 Rant's provides two types of math literals:
 
-* **Statements**: Useful for defining variables. These don't write to the output, and they can contain multiple expressions, separated by semicolons `;`. Statements are enclosed in double-apostrophes (e.g. ``` ``a = 42`` ```)
-* **Expressions**: Enclosed in single-apostrophes. When evaluated, the result is printed. For example, ``` `2 + 2` ``` will print `4`.
+* **Statements**: Useful for defining variables. These don't write to the output, and they can contain multiple expressions, separated by semicolons `;`. Statements are enclosed in double-backticks (e.g. ``` ``a = 42`` ```)
+* **Expressions**: Enclosed in single-backticks. When evaluated, the result is printed. For example, ``` `2 + 2` ``` will print `4`.
