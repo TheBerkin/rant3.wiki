@@ -31,6 +31,7 @@ The `format-name` parameter supports the following formats:
 * Math expression output
 * [`repnum`](repnum), [`repindex`](repindex), [`repcount`](repcount)
 * [`num`](num)
+* [`dist`](dist)
 
 ##Example
 The following is a short example of a pattern that spells out the numbers one to ten:
