@@ -9,6 +9,9 @@ Modifiable properties, such as repetition count and selection behavior, which wi
 ###Channel
 A single output stream from a pattern.
 
+###Constant literal
+Similar to C#'s verbatim strings, [[constant literals]] allow series of characters to be printed explicitly as shown. Double quotes are the only exception: they must be doubled to show up in the string.
+
 ###Flag
 A named boolean value that can be toggled on or off to control execution of parts of a pattern.
 
