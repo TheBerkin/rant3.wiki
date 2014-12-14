@@ -27,7 +27,7 @@
 * [[Arithmetic]]
 * [[Regular expressions]]
 * [[Escape sequences]]
-* [[Constants]]
+* [[Constant literals]]
 * [[Comments]]
 * [[Numbers]]
 
