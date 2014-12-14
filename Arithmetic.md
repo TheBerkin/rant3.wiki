@@ -1,4 +1,4 @@
-Rant can evaluate basic mathematical expressions and statements. All math operations are enclosed in single- or double-backticks``` ` ... ` ```. Elements such as tags or blocks may be included in arithmetic statements and expressions; they will be interpreted down to their outputs before any mathematical operations are performed.
+Rant can evaluate basic mathematical expressions and statements. All math operations are enclosed in single- or double-backticks ``` ` ... ` ```. Elements such as tags or blocks may be included in arithmetic statements and expressions; they will be interpreted down to their outputs before any mathematical operations are performed.
 
 ##Types
 There are two kinds of math literals in Rant:
