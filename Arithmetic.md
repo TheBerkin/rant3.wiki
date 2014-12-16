@@ -18,7 +18,6 @@ Available operators in order of descending precedence:
 |`--` *(postfix)*|Returns a variable's value, then decrements it.|`b = y--`|
 |`++` *(prefix)*|Adds 1 to a variable, then returns it.|`c = 2 * ++d`|
 |`--` *(prefix)*|Subtracts 1 from a variable, then returns it.|`--a + 4`|
-|`/` *(prefix)*|Gets the reciprocal (1 / x) of a value.|`/x`|
 |`^`|Exponent. Raises a value to the specified power.|`x ^ 2`|
 |`^^`|Root. Gets the nth root of the number on the left.|`100^^2`|
 |`*`|Calculates the product of two values.|`10 * a`|
