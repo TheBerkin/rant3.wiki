@@ -1,5 +1,7 @@
 Welcome to the Rant Wiki! Here you can find language documentation, instructions on using the Rant library, and numerous code examples to get you started.
 
+**A new, more comprehensive documentation is available at [rantlang.github.io](http://rantlang.github.io). The information in this wiki might be out of date!**
+
 For a quick guide on integrating Rant into a C# application, [see here](Getting started).
 
 ##Introduction
